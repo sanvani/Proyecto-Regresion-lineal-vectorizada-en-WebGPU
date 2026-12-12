@@ -1,0 +1,144 @@
+webgpu:
+  type: web
+  title: "WebGPU. W3C Candidate Recommendation Draft, 15 de septiembre de 2026"
+  author: "W3C"
+  date: 2026-09-15
+  url: "https://www.w3.org/TR/webgpu/"
+wgsl:
+  type: web
+  title: "WebGPU Shading Language. W3C Candidate Recommendation Draft"
+  author: "W3C"
+  url: "https://www.w3.org/TR/WGSL/"
+tfjs:
+  type: article
+  title: "TensorFlow.js: Machine learning for the web and beyond"
+  author: ["Smilkov, Daniel", "Thorat, Nikhil", "Assogba, Yannick", "Yuan, Ann", "Kreeger, Nick", "Yu, Ping", "Zhang, Kangyi", "Cai, Shanqing", "Nielsen, Eric", "Soergel, David", "Bileschi, Stan", "Terry, Michael", "Nicholson, Charles", "Gupta, Sandeep N.", "Sirajuddin, Sarah", "Sculley, D.", "Monga, Rajat", "Corrado, Greg", "Viegas, Fernanda B.", "Wattenberg, Martin"]
+  date: 2019
+  parent: {type: proceedings, title: "Proceedings of Machine Learning and Systems (MLSys 2019)", volume: 1}
+tensorflow:
+  type: article
+  title: "TensorFlow: A system for large-scale machine learning"
+  author: ["Abadi, Martín", "Barham, Paul", "Chen, Jianmin", "Chen, Zhifeng", "Davis, Andy", "Dean, Jeffrey", "Devin, Matthieu", "Ghemawat, Sanjay", "Irving, Geoffrey", "Isard, Michael", "Kudlur, Manjunath", "Levenberg, Josh", "Monga, Rajat", "Moore, Sherry", "Murray, Derek G.", "Steiner, Benoit", "Tucker, Paul", "Vasudevan, Vijay", "Warden, Pete", "Wicke, Martin", "Yu, Yuan", "Zheng, Xiaoqiang"]
+  date: 2016
+  page-range: 265-283
+  parent: {type: proceedings, title: "12th USENIX Symposium on Operating Systems Design and Implementation (OSDI 16)"}
+pytorch:
+  type: article
+  title: "PyTorch: An imperative style, high-performance deep learning library"
+  author: ["Paszke, Adam", "Gross, Sam", "Massa, Francisco", "Lerer, Adam", "Bradbury, James", "Chanan, Gregory", "Killeen, Trevor", "Lin, Zeming", "Gimelshein, Natalia", "Antiga, Luca", "Desmaison, Alban", "Köpf, Andreas", "Yang, Edward", "DeVito, Zach", "Raison, Martin", "Tejani, Alykhan", "Chilamkurthy, Sasank", "Steiner, Benoit", "Fang, Lu", "Bai, Junjie", "Chintala, Soumith"]
+  date: 2019
+  parent: {type: proceedings, title: "Advances in Neural Information Processing Systems 32 (NeurIPS 2019)"}
+numpy:
+  type: article
+  title: "Array programming with NumPy"
+  author: ["Harris, Charles R.", "Millman, K. Jarrod", "van der Walt, Stéfan J.", "Gommers, Ralf", "Virtanen, Pauli", "Cournapeau, David", "Wieser, Eric", "Taylor, Julian", "Berg, Sebastian", "Smith, Nathaniel J.", "Kern, Robert", "Picus, Matti", "Hoyer, Stephan", "van Kerkwijk, Marten H.", "Brett, Matthew", "Haldane, Allan", "del Río, Jaime Fernández", "Wiebe, Mark", "Peterson, Pearu", "Gérard-Marchant, Pierre", "Sheppard, Kevin", "Reddy, Tyler", "Weckesser, Warren", "Abbasi, Hameer", "Gohlke, Christoph", "Oliphant, Travis E."]
+  date: 2020
+  page-range: 357-362
+  parent: {type: periodical, title: "Nature", volume: 585, issue: 7825}
+webllm:
+  type: misc
+  title: "WebLLM: A high-performance in-browser LLM inference engine"
+  author: ["Ruan, Charlie F.", "Qin, Yucheng", "Zhou, Xun", "Lai, Ruihang", "Jin, Hongyi", "Dong, Yixin", "Hou, Bohan", "Yu, Meng-Shiun", "Zhai, Yiyan", "Agarwal, Sudeep", "Cao, Hangrui", "Feng, Siyuan", "Chen, Tianqi"]
+  date: 2024
+  serial-number: {arxiv: "2412.15803"}
+owens:
+  type: article
+  title: "GPU computing"
+  author: ["Owens, John D.", "Houston, Mike", "Luebke, David", "Green, Simon", "Stone, John E.", "Phillips, James C."]
+  date: 2008
+  page-range: 879-899
+  parent: {type: periodical, title: "Proceedings of the IEEE", volume: 96, issue: 5}
+raina:
+  type: article
+  title: "Large-scale deep unsupervised learning using graphics processors"
+  author: ["Raina, Rajat", "Madhavan, Anand", "Ng, Andrew Y."]
+  date: 2009
+  page-range: 873-880
+  parent: {type: proceedings, title: "Proceedings of the 26th International Conference on Machine Learning (ICML 2009)"}
+catanzaro:
+  type: article
+  title: "Fast support vector machine training and classification on graphics processors"
+  author: ["Catanzaro, Bryan", "Sundaram, Narayanan", "Keutzer, Kurt"]
+  date: 2008
+  page-range: 104-111
+  parent: {type: proceedings, title: "Proceedings of the 25th International Conference on Machine Learning (ICML 2008)"}
+harrisred:
+  type: web
+  title: "Optimizing parallel reduction in CUDA"
+  author: "Harris, Mark"
+  date: 2007
+  url: "https://developer.download.nvidia.com/assets/cuda/files/reduction.pdf"
+roofline:
+  type: article
+  title: "Roofline: An insightful visual performance model for multicore architectures"
+  author: ["Williams, Samuel", "Waterman, Andrew", "Patterson, David"]
+  date: 2009
+  page-range: 65-76
+  parent: {type: periodical, title: "Communications of the ACM", volume: 52, issue: 4}
+stream:
+  type: article
+  title: "Memory bandwidth and machine balance in current high performance computers"
+  author: "McCalpin, John D."
+  date: 1995-12
+  parent: {type: periodical, title: "IEEE Computer Society Technical Committee on Computer Architecture (TCCA) Newsletter"}
+bottou:
+  type: article
+  title: "Optimization methods for large-scale machine learning"
+  author: ["Bottou, Léon", "Curtis, Frank E.", "Nocedal, Jorge"]
+  date: 2018
+  page-range: 223-311
+  parent: {type: periodical, title: "SIAM Review", volume: 60, issue: 2}
+pace:
+  type: article
+  title: "Sparse spatial autoregressions"
+  author: ["Pace, R. Kelley", "Barry, Ronald"]
+  date: 1997
+  page-range: 291-297
+  parent: {type: periodical, title: "Statistics & Probability Letters", volume: 33, issue: 3}
+blackard:
+  type: article
+  title: "Comparative accuracies of artificial neural networks and discriminant analysis in predicting forest cover types from cartographic variables"
+  author: ["Blackard, Jock A.", "Dean, Denis J."]
+  date: 1999
+  page-range: 131-151
+  parent: {type: periodical, title: "Computers and Electronics in Agriculture", volume: 24, issue: 3}
+sklearn:
+  type: article
+  title: "Scikit-learn: Machine learning in Python"
+  author: ["Pedregosa, Fabian", "Varoquaux, Gaël", "Gramfort, Alexandre", "Michel, Vincent", "Thirion, Bertrand", "Grisel, Olivier", "Blondel, Mathieu", "Prettenhofer, Peter", "Weiss, Ron", "Dubourg, Vincent", "Vanderplas, Jake", "Passos, Alexandre", "Cournapeau, David", "Brucher, Matthieu", "Perrot, Matthieu", "Duchesnay, Édouard"]
+  date: 2011
+  page-range: 2825-2830
+  parent: {type: periodical, title: "Journal of Machine Learning Research", volume: 12}
+wasm:
+  type: article
+  title: "Bringing the web up to speed with WebAssembly"
+  author: ["Haas, Andreas", "Rossberg, Andreas", "Schuff, Derek L.", "Titzer, Ben L.", "Holman, Michael", "Gohman, Dan", "Wagner, Luke", "Zakai, Alon", "Bastien, J. F."]
+  date: 2017
+  page-range: 185-200
+  parent: {type: proceedings, title: "Proceedings of the 38th ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI 2017)"}
+notsofast:
+  type: article
+  title: "Not so fast: Analyzing the performance of WebAssembly vs. native code"
+  author: ["Jangda, Abhinav", "Powers, Bobby", "Berger, Emery D.", "Guha, Arjun"]
+  date: 2019
+  parent: {type: proceedings, title: "2019 USENIX Annual Technical Conference (USENIX ATC 19)"}
+tvm:
+  type: article
+  title: "TVM: An automated end-to-end optimizing compiler for deep learning"
+  author: ["Chen, Tianqi", "Moreau, Thierry", "Jiang, Ziheng", "Zheng, Lianmin", "Yan, Eddie", "Shen, Haichen", "Cowan, Meghan", "Wang, Leyuan", "Hu, Yuwei", "Ceze, Luis", "Guestrin, Carlos", "Krishnamurthy, Arvind"]
+  date: 2018
+  page-range: 578-594
+  parent: {type: proceedings, title: "13th USENIX Symposium on Operating Systems Design and Implementation (OSDI 18)"}
+hashprospector:
+  type: web
+  title: "Hash Prospector"
+  author: "Wellons, Christopher"
+  date: 2018
+  url: "https://github.com/skeeto/hash-prospector"
+nickolls:
+  type: article
+  title: "Scalable parallel programming with CUDA"
+  author: ["Nickolls, John", "Buck, Ian", "Garland, Michael", "Skadron, Kevin"]
+  date: 2008
+  page-range: 40-53
+  parent: {type: periodical, title: "ACM Queue", volume: 6, issue: 2}

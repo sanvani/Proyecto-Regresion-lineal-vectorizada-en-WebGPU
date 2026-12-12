@@ -1,0 +1,19 @@
+{
+  "name": "webgpu-linreg",
+  "version": "1.0.0",
+  "description": "Vectorized linear regression (batch gradient descent) with WebGPU compute shaders in WGSL, plus a benchmark against TensorFlow.js and TensorFlow (Python).",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node tests/run_tests.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "devDependencies": {
+    "@webgpu/types": "^0.1.60",
+    "esbuild": "^0.25.0",
+    "playwright": "^1.50.0",
+    "typescript": "^5.7.0"
+  }
+}

@@ -1,0 +1,7194 @@
+{
+ "environment": {
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v1300-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "processor": "x86_64",
+  "cpu_count": 2,
+  "numpy": "2.5.3",
+  "tensorflow": "2.22.0",
+  "tf_devices": [
+   "/physical_device:CPU:0"
+  ],
+  "torch": "2.15.0+cu132",
+  "torch_cuda": false
+ },
+ "results": [
+  {
+   "platform": "python-tensorflow",
+   "dataset": "synthetic",
+   "n": 1000,
+   "d": 2,
+   "p": 3,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 1.6309019999880547,
+     "trainMs": 30.775730000073054,
+     "msPerEpoch": 0.30775730000073054,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 32.40663200006111
+    },
+    {
+     "transferInMs": 0.7918669999753547,
+     "trainMs": 24.131116000035036,
+     "msPerEpoch": 0.24131116000035036,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 24.92298300001039
+    },
+    {
+     "transferInMs": 0.8354069999541025,
+     "trainMs": 23.554191000016544,
+     "msPerEpoch": 0.23554191000016544,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 24.389597999970647
+    },
+    {
+     "transferInMs": 0.9028130000388046,
+     "trainMs": 29.19345999998768,
+     "msPerEpoch": 0.2919345999998768,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 30.096273000026486
+    },
+    {
+     "transferInMs": 0.8251030000110404,
+     "trainMs": 32.65581400000883,
+     "msPerEpoch": 0.3265581400000883,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 33.48091700001987
+    },
+    {
+     "transferInMs": 0.6947809999928722,
+     "trainMs": 27.011749000052987,
+     "msPerEpoch": 0.27011749000052987,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 27.70653000004586
+    },
+    {
+     "transferInMs": 0.8850739999388679,
+     "trainMs": 24.888015999977142,
+     "msPerEpoch": 0.24888015999977142,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 25.77308999991601
+    },
+    {
+     "transferInMs": 0.8596819999411309,
+     "trainMs": 24.576550000006137,
+     "msPerEpoch": 0.24576550000006137,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 25.436231999947267
+    },
+    {
+     "transferInMs": 0.8855759999732982,
+     "trainMs": 24.24445500003003,
+     "msPerEpoch": 0.2424445500003003,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 25.130031000003328
+    },
+    {
+     "transferInMs": 0.6494560000191996,
+     "trainMs": 24.484237000024223,
+     "msPerEpoch": 0.24484237000024223,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 25.133693000043422
+    }
+   ],
+   "median": {
+    "transferInMs": 0.8475444999476167,
+    "trainMs": 24.73228299999164,
+    "msPerEpoch": 0.2473228299999164,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 25.60466099993164
+   },
+   "mse": 0.2257068347824532,
+   "r2": 0.7835448142087952,
+   "thetaHead": [
+    -0.7212398052215576,
+    -0.5719883441925049,
+    0.9830069541931152
+   ],
+   "thetaNorm": 1.3467220067977905
+  },
+  {
+   "platform": "python-torch",
+   "dataset": "synthetic",
+   "n": 1000,
+   "d": 2,
+   "p": 3,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.03101499999047519,
+     "trainMs": 2.32610900002328,
+     "msPerEpoch": 0.023261090000232798,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.357124000013755
+    },
+    {
+     "transferInMs": 0.01618300007066864,
+     "trainMs": 2.118361999919216,
+     "msPerEpoch": 0.02118361999919216,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.1345449999898847
+    },
+    {
+     "transferInMs": 0.006010999982208887,
+     "trainMs": 2.2906590000957294,
+     "msPerEpoch": 0.022906590000957294,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.2966700000779383
+    },
+    {
+     "transferInMs": 0.007922999998299929,
+     "trainMs": 2.126637999936065,
+     "msPerEpoch": 0.02126637999936065,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.134560999934365
+    },
+    {
+     "transferInMs": 0.00491200000851677,
+     "trainMs": 2.249158000040552,
+     "msPerEpoch": 0.02249158000040552,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.2540700000490688
+    },
+    {
+     "transferInMs": 0.005487999942488386,
+     "trainMs": 2.1696490000522317,
+     "msPerEpoch": 0.021696490000522317,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.17513699999472
+    },
+    {
+     "transferInMs": 0.005891999990126351,
+     "trainMs": 2.1965280000131315,
+     "msPerEpoch": 0.021965280000131315,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.202420000003258
+    },
+    {
+     "transferInMs": 0.005730999987463292,
+     "trainMs": 2.176542000029258,
+     "msPerEpoch": 0.02176542000029258,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.182273000016721
+    },
+    {
+     "transferInMs": 0.0051490000032572425,
+     "trainMs": 2.26428999997097,
+     "msPerEpoch": 0.022642899999709698,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.269438999974227
+    },
+    {
+     "transferInMs": 0.008611999987806485,
+     "trainMs": 2.1564070000295033,
+     "msPerEpoch": 0.021564070000295033,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.1650190000173097
+    }
+   ],
+   "median": {
+    "transferInMs": 0.005951499986167619,
+    "trainMs": 2.1865350000211947,
+    "msPerEpoch": 0.021865350000211947,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 2.1923465000099895
+   },
+   "mse": 0.22570683506148753,
+   "r2": 0.7835448139411983,
+   "thetaHead": [
+    -0.7212398052215576,
+    -0.5719883441925049,
+    0.9830069541931152
+   ],
+   "thetaNorm": 1.3467220067977905
+  },
+  {
+   "platform": "python-numpy",
+   "dataset": "synthetic",
+   "n": 1000,
+   "d": 2,
+   "p": 3,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.0025960000584746012,
+     "trainMs": 0.283942000010029,
+     "msPerEpoch": 0.00283942000010029,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.2865380000685036
+    },
+    {
+     "transferInMs": 0.0005519999604075565,
+     "trainMs": 0.3098570000474865,
+     "msPerEpoch": 0.003098570000474865,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.31040900000789406
+    },
+    {
+     "transferInMs": 0.0007160000450312509,
+     "trainMs": 0.2815569999938816,
+     "msPerEpoch": 0.002815569999938816,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.28227300003891287
+    },
+    {
+     "transferInMs": 0.0006079999366193078,
+     "trainMs": 0.27877700006229134,
+     "msPerEpoch": 0.0027877700006229134,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.27938499999891064
+    },
+    {
+     "transferInMs": 0.0005880000344404834,
+     "trainMs": 0.33553900004790194,
+     "msPerEpoch": 0.0033553900004790194,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.3361270000823424
+    },
+    {
+     "transferInMs": 0.0006440000106522348,
+     "trainMs": 0.2852420000181155,
+     "msPerEpoch": 0.002852420000181155,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.28588600002876774
+    },
+    {
+     "transferInMs": 0.0006620000476686982,
+     "trainMs": 0.27981699997781107,
+     "msPerEpoch": 0.0027981699997781107,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.28047900002547976
+    },
+    {
+     "transferInMs": 0.00024499991013726685,
+     "trainMs": 0.2785820000781314,
+     "msPerEpoch": 0.002785820000781314,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.27882699998826865
+    },
+    {
+     "transferInMs": 0.00029900002118665725,
+     "trainMs": 0.2998779999643375,
+     "msPerEpoch": 0.002998779999643375,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.30017699998552416
+    },
+    {
+     "transferInMs": 0.0006600000688194996,
+     "trainMs": 0.27865199990628753,
+     "msPerEpoch": 0.0027865199990628753,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.27931199997510703
+    }
+   ],
+   "median": {
+    "transferInMs": 0.0006259999736357713,
+    "trainMs": 0.2827495000019553,
+    "msPerEpoch": 0.002827495000019553,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 0.2840795000338403
+   },
+   "mse": 0.2257068347824532,
+   "r2": 0.7835448142087952,
+   "thetaHead": [
+    -0.7212398052215576,
+    -0.5719883441925049,
+    0.9830069541931152
+   ],
+   "thetaNorm": 1.3467220067977905
+  },
+  {
+   "platform": "python-tensorflow",
+   "dataset": "synthetic",
+   "n": 1000,
+   "d": 5,
+   "p": 6,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.6956549999586059,
+     "trainMs": 23.555528999963826,
+     "msPerEpoch": 0.23555528999963826,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 24.251183999922432
+    },
+    {
+     "transferInMs": 0.7359119999819086,
+     "trainMs": 27.443776000040998,
+     "msPerEpoch": 0.27443776000041,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 28.179688000022907
+    },
+    {
+     "transferInMs": 1.1088420000078258,
+     "trainMs": 33.525059999988116,
+     "msPerEpoch": 0.33525059999988116,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 34.63390199999594
+    },
+    {
+     "transferInMs": 0.8291460000009465,
+     "trainMs": 30.56136299994705,
+     "msPerEpoch": 0.3056136299994705,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 31.390508999947997
+    },
+    {
+     "transferInMs": 0.7576389999712774,
+     "trainMs": 25.680620999992243,
+     "msPerEpoch": 0.25680620999992243,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 26.43825999996352
+    },
+    {
+     "transferInMs": 0.7086089999575051,
+     "trainMs": 25.762859999986176,
+     "msPerEpoch": 0.25762859999986176,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 26.47146899994368
+    },
+    {
+     "transferInMs": 0.8401019999837445,
+     "trainMs": 27.339979000089443,
+     "msPerEpoch": 0.2733997900008944,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 28.180081000073187
+    },
+    {
+     "transferInMs": 0.8522919999904843,
+     "trainMs": 24.852495999994062,
+     "msPerEpoch": 0.24852495999994062,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 25.704787999984546
+    },
+    {
+     "transferInMs": 0.9047270000337448,
+     "trainMs": 26.855783999963023,
+     "msPerEpoch": 0.26855783999963023,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 27.760510999996768
+    },
+    {
+     "transferInMs": 0.7886679999273838,
+     "trainMs": 25.488028999916423,
+     "msPerEpoch": 0.25488028999916423,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 26.276696999843807
+    }
+   ],
+   "median": {
+    "transferInMs": 0.8089069999641652,
+    "trainMs": 26.3093219999746,
+    "msPerEpoch": 0.263093219999746,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 27.115989999970225
+   },
+   "mse": 0.22518507707251462,
+   "r2": 0.8923263223336174,
+   "thetaHead": [
+    -0.7178902626037598,
+    -0.578376829624176,
+    -0.5192750692367554,
+    -0.1684456616640091,
+    0.8260605335235596
+   ],
+   "thetaNorm": 1.6726980209350586
+  },
+  {
+   "platform": "python-torch",
+   "dataset": "synthetic",
+   "n": 1000,
+   "d": 5,
+   "p": 6,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.011139000093862705,
+     "trainMs": 2.1747779999259365,
+     "msPerEpoch": 0.021747779999259365,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.185917000019799
+    },
+    {
+     "transferInMs": 0.00651800007744896,
+     "trainMs": 2.3366399999531495,
+     "msPerEpoch": 0.023366399999531495,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.3431580000305985
+    },
+    {
+     "transferInMs": 0.006025000061526953,
+     "trainMs": 2.1615829999745984,
+     "msPerEpoch": 0.021615829999745984,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.1676080000361253
+    },
+    {
+     "transferInMs": 0.00547100000858336,
+     "trainMs": 3.9465869999730785,
+     "msPerEpoch": 0.039465869999730785,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.952057999981662
+    },
+    {
+     "transferInMs": 0.037904999999227584,
+     "trainMs": 2.0840309999812234,
+     "msPerEpoch": 0.020840309999812234,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.121935999980451
+    },
+    {
+     "transferInMs": 0.0056829999266483355,
+     "trainMs": 2.0301990000461956,
+     "msPerEpoch": 0.020301990000461956,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.035881999972844
+    },
+    {
+     "transferInMs": 0.004888000034952711,
+     "trainMs": 2.4055709999402097,
+     "msPerEpoch": 0.024055709999402097,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.4104589999751624
+    },
+    {
+     "transferInMs": 0.005208999937167391,
+     "trainMs": 2.086622000092575,
+     "msPerEpoch": 0.02086622000092575,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.0918310000297424
+    },
+    {
+     "transferInMs": 0.005149999992681842,
+     "trainMs": 2.0937699999876713,
+     "msPerEpoch": 0.020937699999876713,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.098919999980353
+    },
+    {
+     "transferInMs": 0.005086999976811057,
+     "trainMs": 2.023648999966099,
+     "msPerEpoch": 0.02023648999966099,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.02873599994291
+    }
+   ],
+   "median": {
+    "transferInMs": 0.005576999967615848,
+    "trainMs": 2.127676499981135,
+    "msPerEpoch": 0.02127676499981135,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 2.144772000008288
+   },
+   "mse": 0.22518507717093622,
+   "r2": 0.8923263222865565,
+   "thetaHead": [
+    -0.7178902626037598,
+    -0.578376829624176,
+    -0.5192750692367554,
+    -0.1684456467628479,
+    0.8260605335235596
+   ],
+   "thetaNorm": 1.6726980209350586
+  },
+  {
+   "platform": "python-numpy",
+   "dataset": "synthetic",
+   "n": 1000,
+   "d": 5,
+   "p": 6,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.0007659999710085685,
+     "trainMs": 0.46789199996055686,
+     "msPerEpoch": 0.004678919999605569,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.4686579999315654
+    },
+    {
+     "transferInMs": 0.000467000063508749,
+     "trainMs": 0.4548819999854459,
+     "msPerEpoch": 0.004548819999854459,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.4553490000489546
+    },
+    {
+     "transferInMs": 0.0003170000582031207,
+     "trainMs": 0.48114200001236895,
+     "msPerEpoch": 0.0048114200001236895,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.4814590000705721
+    },
+    {
+     "transferInMs": 0.0007009999762885855,
+     "trainMs": 0.45716099998571735,
+     "msPerEpoch": 0.0045716099998571735,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.45786199996200594
+    },
+    {
+     "transferInMs": 0.0004119999630347593,
+     "trainMs": 0.4762019999589029,
+     "msPerEpoch": 0.004762019999589029,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.47661399992193765
+    },
+    {
+     "transferInMs": 0.0006689999736408936,
+     "trainMs": 0.45625099994595075,
+     "msPerEpoch": 0.0045625099994595075,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.45691999991959165
+    },
+    {
+     "transferInMs": 0.00041300006614619633,
+     "trainMs": 0.5259349999278129,
+     "msPerEpoch": 0.005259349999278129,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.5263479999939591
+    },
+    {
+     "transferInMs": 0.0008329999445777503,
+     "trainMs": 0.4554570000436797,
+     "msPerEpoch": 0.004554570000436797,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.4562899999882575
+    },
+    {
+     "transferInMs": 0.000311000007968687,
+     "trainMs": 0.47267100001135987,
+     "msPerEpoch": 0.004726710000113599,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.47298200001932855
+    },
+    {
+     "transferInMs": 0.000674000034450728,
+     "trainMs": 0.46113400003378047,
+     "msPerEpoch": 0.004611340000337805,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.4618080000682312
+    }
+   ],
+   "median": {
+    "transferInMs": 0.0005680000185748213,
+    "trainMs": 0.46451299999716866,
+    "msPerEpoch": 0.004645129999971687,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 0.4652329999998983
+   },
+   "mse": 0.22518507685143327,
+   "r2": 0.8923263224393289,
+   "thetaHead": [
+    -0.7178902626037598,
+    -0.578376829624176,
+    -0.5192750692367554,
+    -0.1684456467628479,
+    0.8260605335235596
+   ],
+   "thetaNorm": 1.6726980209350586
+  },
+  {
+   "platform": "python-tensorflow",
+   "dataset": "synthetic",
+   "n": 1000,
+   "d": 10,
+   "p": 11,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.7656039999801578,
+     "trainMs": 22.750481000002765,
+     "msPerEpoch": 0.22750481000002765,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 23.516084999982922
+    },
+    {
+     "transferInMs": 0.7467579999911322,
+     "trainMs": 33.80753999999797,
+     "msPerEpoch": 0.3380753999999797,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 34.5542979999891
+    },
+    {
+     "transferInMs": 0.8564739999883386,
+     "trainMs": 37.203097999963575,
+     "msPerEpoch": 0.37203097999963575,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 38.05957199995191
+    },
+    {
+     "transferInMs": 1.089777999936814,
+     "trainMs": 35.02455299997109,
+     "msPerEpoch": 0.3502455299997109,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 36.11433099990791
+    },
+    {
+     "transferInMs": 0.8430780000026061,
+     "trainMs": 35.796070000060354,
+     "msPerEpoch": 0.35796070000060354,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 36.63914800006296
+    },
+    {
+     "transferInMs": 0.9767059999603589,
+     "trainMs": 35.18154500000037,
+     "msPerEpoch": 0.3518154500000037,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 36.15825099996073
+    },
+    {
+     "transferInMs": 0.965131999919322,
+     "trainMs": 30.559772999936285,
+     "msPerEpoch": 0.30559772999936285,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 31.524904999855607
+    },
+    {
+     "transferInMs": 0.9520270000393793,
+     "trainMs": 32.698180000011234,
+     "msPerEpoch": 0.32698180000011234,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 33.650207000050614
+    },
+    {
+     "transferInMs": 0.8144089999859716,
+     "trainMs": 32.23497999999836,
+     "msPerEpoch": 0.3223497999999836,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 33.04938899998433
+    },
+    {
+     "transferInMs": 0.698572000032982,
+     "trainMs": 26.74803200000042,
+     "msPerEpoch": 0.2674803200000042,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 27.446604000033403
+    }
+   ],
+   "median": {
+    "transferInMs": 0.8497759999954724,
+    "trainMs": 33.2528600000046,
+    "msPerEpoch": 0.332528600000046,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 34.10225250001986
+   },
+   "mse": 0.22389004533101825,
+   "r2": 0.9502660319858165,
+   "thetaHead": [
+    -0.7105374932289124,
+    -0.5873317122459412,
+    -0.5164973735809326,
+    -0.20233210921287537,
+    0.8053463101387024
+   ],
+   "thetaNorm": 2.355820894241333
+  },
+  {
+   "platform": "python-torch",
+   "dataset": "synthetic",
+   "n": 1000,
+   "d": 10,
+   "p": 11,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.009123000040744955,
+     "trainMs": 2.385560999982772,
+     "msPerEpoch": 0.02385560999982772,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.394684000023517
+    },
+    {
+     "transferInMs": 0.009219999924425792,
+     "trainMs": 2.379137000048104,
+     "msPerEpoch": 0.023791370000481038,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.3883569999725296
+    },
+    {
+     "transferInMs": 0.010945999974865117,
+     "trainMs": 2.3019999999860374,
+     "msPerEpoch": 0.023019999999860374,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.3129459999609026
+    },
+    {
+     "transferInMs": 0.009343999977318163,
+     "trainMs": 2.297833000056926,
+     "msPerEpoch": 0.022978330000569258,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.307177000034244
+    },
+    {
+     "transferInMs": 0.011248999953750172,
+     "trainMs": 2.7239250000548054,
+     "msPerEpoch": 0.027239250000548054,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.7351740000085556
+    },
+    {
+     "transferInMs": 0.07433999996919738,
+     "trainMs": 2.398294000045098,
+     "msPerEpoch": 0.02398294000045098,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.4726340000142955
+    },
+    {
+     "transferInMs": 0.008154000056492805,
+     "trainMs": 2.38323499991111,
+     "msPerEpoch": 0.023832349999111102,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.391388999967603
+    },
+    {
+     "transferInMs": 0.007521000043198001,
+     "trainMs": 2.261282999938885,
+     "msPerEpoch": 0.02261282999938885,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.268803999982083
+    },
+    {
+     "transferInMs": 0.009228999942934024,
+     "trainMs": 2.389960000073188,
+     "msPerEpoch": 0.02389960000073188,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.399189000016122
+    },
+    {
+     "transferInMs": 0.0063060000456971466,
+     "trainMs": 2.2365439999703085,
+     "msPerEpoch": 0.022365439999703085,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.2428500000160057
+    }
+   ],
+   "median": {
+    "transferInMs": 0.009224499933679908,
+    "trainMs": 2.381185999979607,
+    "msPerEpoch": 0.02381185999979607,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 2.3898729999700663
+   },
+   "mse": 0.22389004505579232,
+   "r2": 0.9502660320469539,
+   "thetaHead": [
+    -0.7105374932289124,
+    -0.5873317122459412,
+    -0.5164974331855774,
+    -0.20233212411403656,
+    0.8053463101387024
+   ],
+   "thetaNorm": 2.355820894241333
+  },
+  {
+   "platform": "python-numpy",
+   "dataset": "synthetic",
+   "n": 1000,
+   "d": 10,
+   "p": 11,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.000420999981542991,
+     "trainMs": 0.5404020000696619,
+     "msPerEpoch": 0.005404020000696619,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.5408230000512049
+    },
+    {
+     "transferInMs": 0.000525000018569699,
+     "trainMs": 0.5844300000035219,
+     "msPerEpoch": 0.0058443000000352185,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.5849550000220916
+    },
+    {
+     "transferInMs": 0.0012900000001536682,
+     "trainMs": 0.5828880000535719,
+     "msPerEpoch": 0.005828880000535719,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.5841780000537256
+    },
+    {
+     "transferInMs": 0.0028100000690756133,
+     "trainMs": 0.5648049999535942,
+     "msPerEpoch": 0.005648049999535942,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.5676150000226698
+    },
+    {
+     "transferInMs": 0.000828999986879353,
+     "trainMs": 0.5803440000136106,
+     "msPerEpoch": 0.005803440000136106,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.58117300000049
+    },
+    {
+     "transferInMs": 0.0010229999816147028,
+     "trainMs": 0.5053029999544378,
+     "msPerEpoch": 0.005053029999544378,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.5063259999360525
+    },
+    {
+     "transferInMs": 0.00026099996830453165,
+     "trainMs": 0.5453420000094411,
+     "msPerEpoch": 0.005453420000094411,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.5456029999777456
+    },
+    {
+     "transferInMs": 0.0008589998969910084,
+     "trainMs": 0.5230550000305811,
+     "msPerEpoch": 0.005230550000305811,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.5239139999275721
+    },
+    {
+     "transferInMs": 0.00033200001325894846,
+     "trainMs": 0.533154999970975,
+     "msPerEpoch": 0.00533154999970975,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.533486999984234
+    },
+    {
+     "transferInMs": 0.0007530001084887772,
+     "trainMs": 0.9377330000006623,
+     "msPerEpoch": 0.009377330000006623,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.9384860001091511
+    }
+   ],
+   "median": {
+    "transferInMs": 0.0007910000476840651,
+    "trainMs": 0.5550734999815177,
+    "msPerEpoch": 0.005550734999815177,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 0.5566090000002077
+   },
+   "mse": 0.22389004434372264,
+   "r2": 0.9502660322051301,
+   "thetaHead": [
+    -0.7105374932289124,
+    -0.5873317122459412,
+    -0.5164973735809326,
+    -0.20233210921287537,
+    0.8053463101387024
+   ],
+   "thetaNorm": 2.355820894241333
+  },
+  {
+   "platform": "python-tensorflow",
+   "dataset": "synthetic",
+   "n": 1000,
+   "d": 20,
+   "p": 21,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.6475209999052822,
+     "trainMs": 23.840526000071804,
+     "msPerEpoch": 0.23840526000071804,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 24.488046999977087
+    },
+    {
+     "transferInMs": 0.7924479999701362,
+     "trainMs": 27.458189999947535,
+     "msPerEpoch": 0.27458189999947535,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 28.25063799991767
+    },
+    {
+     "transferInMs": 0.7748980000314987,
+     "trainMs": 27.14053599993349,
+     "msPerEpoch": 0.2714053599993349,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 27.91543399996499
+    },
+    {
+     "transferInMs": 0.8511639999824183,
+     "trainMs": 25.03875899992636,
+     "msPerEpoch": 0.2503875899992636,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 25.889922999908777
+    },
+    {
+     "transferInMs": 0.6834220000655478,
+     "trainMs": 29.380575000004683,
+     "msPerEpoch": 0.29380575000004683,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 30.06399700007023
+    },
+    {
+     "transferInMs": 0.8356490000096528,
+     "trainMs": 24.26978699998017,
+     "msPerEpoch": 0.2426978699998017,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 25.105435999989822
+    },
+    {
+     "transferInMs": 0.7611780000615909,
+     "trainMs": 24.65988100004779,
+     "msPerEpoch": 0.2465988100004779,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 25.42105900010938
+    },
+    {
+     "transferInMs": 0.9314600000607243,
+     "trainMs": 24.90233100002115,
+     "msPerEpoch": 0.2490233100002115,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 25.833791000081874
+    },
+    {
+     "transferInMs": 0.831352999966839,
+     "trainMs": 30.07332199990742,
+     "msPerEpoch": 0.3007332199990742,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 30.90467499987426
+    },
+    {
+     "transferInMs": 0.970625000036307,
+     "trainMs": 23.19843200007199,
+     "msPerEpoch": 0.2319843200007199,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 24.169057000108296
+    }
+   ],
+   "median": {
+    "transferInMs": 0.8119004999684876,
+    "trainMs": 24.970544999973754,
+    "msPerEpoch": 0.24970544999973754,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 25.861856999995325
+   },
+   "mse": 0.21818434645714246,
+   "r2": 0.9694890218325467,
+   "thetaHead": [
+    -0.6941920518875122,
+    -0.5570977926254272,
+    -0.501619815826416,
+    -0.20919494330883026,
+    0.8086501955986023
+   ],
+   "thetaNorm": 2.855475664138794
+  },
+  {
+   "platform": "python-torch",
+   "dataset": "synthetic",
+   "n": 1000,
+   "d": 20,
+   "p": 21,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.011165000046275964,
+     "trainMs": 2.580404000013914,
+     "msPerEpoch": 0.02580404000013914,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.59156900006019
+    },
+    {
+     "transferInMs": 0.00683999996908824,
+     "trainMs": 2.367526000057296,
+     "msPerEpoch": 0.023675260000572962,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.3743660000263844
+    },
+    {
+     "transferInMs": 0.010432000067339686,
+     "trainMs": 2.2961070000064865,
+     "msPerEpoch": 0.022961070000064865,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.306539000073826
+    },
+    {
+     "transferInMs": 0.005941000040365907,
+     "trainMs": 2.292918999955873,
+     "msPerEpoch": 0.02292918999955873,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.298859999996239
+    },
+    {
+     "transferInMs": 0.0056249999715873855,
+     "trainMs": 2.2828439999784678,
+     "msPerEpoch": 0.022828439999784678,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.288468999950055
+    },
+    {
+     "transferInMs": 0.005325999950400728,
+     "trainMs": 2.493931000003613,
+     "msPerEpoch": 0.02493931000003613,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.4992569999540137
+    },
+    {
+     "transferInMs": 0.006672999916190747,
+     "trainMs": 2.286504000039713,
+     "msPerEpoch": 0.02286504000039713,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.2931769999559037
+    },
+    {
+     "transferInMs": 0.008382000032725045,
+     "trainMs": 2.275126999961685,
+     "msPerEpoch": 0.022751269999616852,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.2835089999944103
+    },
+    {
+     "transferInMs": 0.006222000024536101,
+     "trainMs": 2.4794290000045294,
+     "msPerEpoch": 0.024794290000045294,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.4856510000290655
+    },
+    {
+     "transferInMs": 0.005679000082636776,
+     "trainMs": 2.387612999996236,
+     "msPerEpoch": 0.02387612999996236,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.3932920000788727
+    }
+   ],
+   "median": {
+    "transferInMs": 0.006447499970363424,
+    "trainMs": 2.3318165000318913,
+    "msPerEpoch": 0.023318165000318913,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 2.3404525000501053
+   },
+   "mse": 0.2181843570419747,
+   "r2": 0.96948902035236,
+   "thetaHead": [
+    -0.6941920518875122,
+    -0.5570977926254272,
+    -0.501619815826416,
+    -0.20919494330883026,
+    0.8086501955986023
+   ],
+   "thetaNorm": 2.855475664138794
+  },
+  {
+   "platform": "python-numpy",
+   "dataset": "synthetic",
+   "n": 1000,
+   "d": 20,
+   "p": 21,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.000426999918090587,
+     "trainMs": 0.5433450000964513,
+     "msPerEpoch": 0.005433450000964513,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.5437720000145418
+    },
+    {
+     "transferInMs": 0.0006180000582389766,
+     "trainMs": 0.562409999929514,
+     "msPerEpoch": 0.00562409999929514,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.563027999987753
+    },
+    {
+     "transferInMs": 0.0007430001005559461,
+     "trainMs": 0.5367049999449591,
+     "msPerEpoch": 0.005367049999449591,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.5374480000455151
+    },
+    {
+     "transferInMs": 0.00029899990749981953,
+     "trainMs": 0.5639940000037313,
+     "msPerEpoch": 0.0056399400000373134,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.5642929999112312
+    },
+    {
+     "transferInMs": 0.0007200000027296483,
+     "trainMs": 0.5732979999493182,
+     "msPerEpoch": 0.005732979999493182,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.5740179999520478
+    },
+    {
+     "transferInMs": 0.0006950000397409895,
+     "trainMs": 0.5589149999423171,
+     "msPerEpoch": 0.005589149999423171,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.5596099999820581
+    },
+    {
+     "transferInMs": 0.0006720000556015293,
+     "trainMs": 0.5576679999421685,
+     "msPerEpoch": 0.005576679999421685,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.5583399999977701
+    },
+    {
+     "transferInMs": 0.0006849999181213207,
+     "trainMs": 0.5387100000007194,
+     "msPerEpoch": 0.0053871000000071945,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.5393949999188408
+    },
+    {
+     "transferInMs": 0.00035699997624760726,
+     "trainMs": 0.5559790000688736,
+     "msPerEpoch": 0.005559790000688736,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.5563360000451212
+    },
+    {
+     "transferInMs": 0.0006839999286967213,
+     "trainMs": 0.539180000032502,
+     "msPerEpoch": 0.00539180000032502,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.5398639999611987
+    }
+   ],
+   "median": {
+    "transferInMs": 0.0006779999921491253,
+    "trainMs": 0.556823500005521,
+    "msPerEpoch": 0.0055682350000552105,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 0.5573380000214456
+   },
+   "mse": 0.21818434884022156,
+   "r2": 0.969489021499296,
+   "thetaHead": [
+    -0.6941920518875122,
+    -0.5570977926254272,
+    -0.501619815826416,
+    -0.20919494330883026,
+    0.8086501955986023
+   ],
+   "thetaNorm": 2.855475664138794
+  },
+  {
+   "platform": "python-tensorflow",
+   "dataset": "synthetic",
+   "n": 1000,
+   "d": 50,
+   "p": 51,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.8811609999384018,
+     "trainMs": 22.806704000004174,
+     "msPerEpoch": 0.22806704000004174,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 23.687864999942576
+    },
+    {
+     "transferInMs": 0.9683060000043042,
+     "trainMs": 26.39262500008499,
+     "msPerEpoch": 0.2639262500008499,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 27.360931000089295
+    },
+    {
+     "transferInMs": 0.968717999967339,
+     "trainMs": 25.073194000015064,
+     "msPerEpoch": 0.25073194000015064,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 26.041911999982403
+    },
+    {
+     "transferInMs": 0.802309999926365,
+     "trainMs": 27.101834000063718,
+     "msPerEpoch": 0.2710183400006372,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 27.904143999990083
+    },
+    {
+     "transferInMs": 0.9043479999490955,
+     "trainMs": 28.351527000040733,
+     "msPerEpoch": 0.2835152700004073,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 29.255874999989828
+    },
+    {
+     "transferInMs": 0.979623000034735,
+     "trainMs": 24.982330000057118,
+     "msPerEpoch": 0.24982330000057118,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 25.961953000091853
+    },
+    {
+     "transferInMs": 0.6398699999863311,
+     "trainMs": 25.36179200001243,
+     "msPerEpoch": 0.2536179200001243,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 26.00166199999876
+    },
+    {
+     "transferInMs": 0.9459600000809587,
+     "trainMs": 26.731613000038124,
+     "msPerEpoch": 0.26731613000038124,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 27.677573000119082
+    },
+    {
+     "transferInMs": 0.911891999976433,
+     "trainMs": 27.3571359999778,
+     "msPerEpoch": 0.273571359999778,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 28.269027999954233
+    },
+    {
+     "transferInMs": 0.8149309999225807,
+     "trainMs": 24.82980199999929,
+     "msPerEpoch": 0.2482980199999929,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 25.64473299992187
+    }
+   ],
+   "median": {
+    "transferInMs": 0.9081199999627643,
+    "trainMs": 25.87720850004871,
+    "msPerEpoch": 0.2587720850004871,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 26.70142150003585
+   },
+   "mse": 0.21607041114102418,
+   "r2": 0.9881223825650733,
+   "thetaHead": [
+    -0.693548321723938,
+    -0.5746249556541443,
+    -0.5219751596450806,
+    -0.18129856884479523,
+    0.805025577545166
+   ],
+   "thetaNorm": 4.425965785980225
+  },
+  {
+   "platform": "python-torch",
+   "dataset": "synthetic",
+   "n": 1000,
+   "d": 50,
+   "p": 51,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.007176999929470185,
+     "trainMs": 2.856640000004518,
+     "msPerEpoch": 0.028566400000045178,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.863816999933988
+    },
+    {
+     "transferInMs": 0.01087300006474834,
+     "trainMs": 2.4262770000405,
+     "msPerEpoch": 0.024262770000405,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.437150000105248
+    },
+    {
+     "transferInMs": 0.007669999945392192,
+     "trainMs": 2.4559240000598948,
+     "msPerEpoch": 0.024559240000598948,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.463594000005287
+    },
+    {
+     "transferInMs": 0.005792000024484878,
+     "trainMs": 2.405823000003693,
+     "msPerEpoch": 0.02405823000003693,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.4116150000281777
+    },
+    {
+     "transferInMs": 0.005485999963639188,
+     "trainMs": 2.3343689999819617,
+     "msPerEpoch": 0.023343689999819617,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.339854999945601
+    },
+    {
+     "transferInMs": 0.005121999947732547,
+     "trainMs": 2.802789000043049,
+     "msPerEpoch": 0.02802789000043049,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.8079109999907814
+    },
+    {
+     "transferInMs": 0.006727000027240138,
+     "trainMs": 2.55587000003743,
+     "msPerEpoch": 0.0255587000003743,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.5625970000646703
+    },
+    {
+     "transferInMs": 0.0067590000298878294,
+     "trainMs": 2.3850569999694926,
+     "msPerEpoch": 0.023850569999694926,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.3918159999993804
+    },
+    {
+     "transferInMs": 0.010220999911325634,
+     "trainMs": 2.468053000029613,
+     "msPerEpoch": 0.02468053000029613,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.4782739999409387
+    },
+    {
+     "transferInMs": 0.00726199994005583,
+     "trainMs": 2.614187000062884,
+     "msPerEpoch": 0.026141870000628842,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.62144900000294
+    }
+   ],
+   "median": {
+    "transferInMs": 0.006967999979679007,
+    "trainMs": 2.461988500044754,
+    "msPerEpoch": 0.02461988500044754,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 2.470933999973113
+   },
+   "mse": 0.21607042231062418,
+   "r2": 0.9881223819510687,
+   "thetaHead": [
+    -0.693548321723938,
+    -0.5746249556541443,
+    -0.5219751596450806,
+    -0.18129856884479523,
+    0.8050256371498108
+   ],
+   "thetaNorm": 4.425965785980225
+  },
+  {
+   "platform": "python-numpy",
+   "dataset": "synthetic",
+   "n": 1000,
+   "d": 50,
+   "p": 51,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.000525000018569699,
+     "trainMs": 0.8460279999553677,
+     "msPerEpoch": 0.008460279999553677,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.8465529999739374
+    },
+    {
+     "transferInMs": 0.0007070000265230192,
+     "trainMs": 0.876924999943185,
+     "msPerEpoch": 0.00876924999943185,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.877631999969708
+    },
+    {
+     "transferInMs": 0.0007160000450312509,
+     "trainMs": 0.9430899999642861,
+     "msPerEpoch": 0.009430899999642861,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.9438060000093174
+    },
+    {
+     "transferInMs": 0.0008770000476943096,
+     "trainMs": 0.8756919999086676,
+     "msPerEpoch": 0.008756919999086676,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.876568999956362
+    },
+    {
+     "transferInMs": 0.0008490000027450151,
+     "trainMs": 0.8907729999236835,
+     "msPerEpoch": 0.008907729999236835,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.8916219999264285
+    },
+    {
+     "transferInMs": 0.0007400000185953104,
+     "trainMs": 0.8739200000036362,
+     "msPerEpoch": 0.008739200000036362,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.8746600000222315
+    },
+    {
+     "transferInMs": 0.0006960000291655888,
+     "trainMs": 0.8726799999294599,
+     "msPerEpoch": 0.008726799999294599,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.8733759999586255
+    },
+    {
+     "transferInMs": 0.0006970000185901881,
+     "trainMs": 0.8388490000470483,
+     "msPerEpoch": 0.008388490000470483,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.8395460000656385
+    },
+    {
+     "transferInMs": 0.0003879999894706998,
+     "trainMs": 1.0250620000533672,
+     "msPerEpoch": 0.010250620000533672,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1.025450000042838
+    },
+    {
+     "transferInMs": 0.001249999968422344,
+     "trainMs": 0.8717190000879782,
+     "msPerEpoch": 0.008717190000879782,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 0.8729690000564005
+    }
+   ],
+   "median": {
+    "transferInMs": 0.000711500035777135,
+    "trainMs": 0.8748059999561519,
+    "msPerEpoch": 0.00874805999956152,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 0.8756144999892967
+   },
+   "mse": 0.21607041047373407,
+   "r2": 0.988122382601755,
+   "thetaHead": [
+    -0.693548321723938,
+    -0.5746249556541443,
+    -0.5219751596450806,
+    -0.18129856884479523,
+    0.805025577545166
+   ],
+   "thetaNorm": 4.425965785980225
+  },
+  {
+   "platform": "python-tensorflow",
+   "dataset": "synthetic",
+   "n": 1000,
+   "d": 100,
+   "p": 101,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.7866800000329022,
+     "trainMs": 22.62397200001942,
+     "msPerEpoch": 0.2262397200001942,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 23.410652000052323
+    },
+    {
+     "transferInMs": 0.9329409999736527,
+     "trainMs": 24.365862999957244,
+     "msPerEpoch": 0.24365862999957244,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 25.298803999930897
+    },
+    {
+     "transferInMs": 0.7126369999923554,
+     "trainMs": 26.337024999975256,
+     "msPerEpoch": 0.26337024999975256,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 27.04966199996761
+    },
+    {
+     "transferInMs": 1.0831280000047627,
+     "trainMs": 29.232201000013447,
+     "msPerEpoch": 0.29232201000013447,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 30.31532900001821
+    },
+    {
+     "transferInMs": 0.8207669999364953,
+     "trainMs": 26.028413000062756,
+     "msPerEpoch": 0.26028413000062756,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 26.84917999999925
+    },
+    {
+     "transferInMs": 1.0664860000133558,
+     "trainMs": 25.117734999980712,
+     "msPerEpoch": 0.2511773499998071,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 26.184220999994068
+    },
+    {
+     "transferInMs": 0.7256059999463105,
+     "trainMs": 23.837444000037067,
+     "msPerEpoch": 0.23837444000037067,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 24.563049999983377
+    },
+    {
+     "transferInMs": 0.9377689999610084,
+     "trainMs": 25.356993999935185,
+     "msPerEpoch": 0.25356993999935185,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 26.294762999896193
+    },
+    {
+     "transferInMs": 0.9521719999838751,
+     "trainMs": 27.97366900006182,
+     "msPerEpoch": 0.2797366900006182,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 28.925841000045693
+    },
+    {
+     "transferInMs": 1.093789999913497,
+     "trainMs": 29.226136999909613,
+     "msPerEpoch": 0.29226136999909613,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 30.31992699982311
+    }
+   ],
+   "median": {
+    "transferInMs": 0.9353549999673305,
+    "trainMs": 25.69270349999897,
+    "msPerEpoch": 0.2569270349999897,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 26.571971499947722
+   },
+   "mse": 0.20570788882144125,
+   "r2": 0.9942077881710263,
+   "thetaHead": [
+    -0.7358999252319336,
+    -0.5707152485847473,
+    -0.5118995904922485,
+    -0.1934392750263214,
+    0.8268109560012817
+   ],
+   "thetaNorm": 6.213071346282959
+  },
+  {
+   "platform": "python-torch",
+   "dataset": "synthetic",
+   "n": 1000,
+   "d": 100,
+   "p": 101,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.013735000038650469,
+     "trainMs": 3.094494999913877,
+     "msPerEpoch": 0.03094494999913877,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.1082299999525276
+    },
+    {
+     "transferInMs": 0.015541000038865604,
+     "trainMs": 2.826718000051187,
+     "msPerEpoch": 0.02826718000051187,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.8422590000900527
+    },
+    {
+     "transferInMs": 0.013149999972483783,
+     "trainMs": 3.0950850000408536,
+     "msPerEpoch": 0.030950850000408536,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.1082350000133374
+    },
+    {
+     "transferInMs": 0.015050000001792796,
+     "trainMs": 2.9207310000174402,
+     "msPerEpoch": 0.029207310000174402,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.935781000019233
+    },
+    {
+     "transferInMs": 0.017478999893683067,
+     "trainMs": 3.0757110000649845,
+     "msPerEpoch": 0.030757110000649845,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.0931899999586676
+    },
+    {
+     "transferInMs": 0.020445000018298742,
+     "trainMs": 3.4909039999320157,
+     "msPerEpoch": 0.03490903999932016,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.5113489999503145
+    },
+    {
+     "transferInMs": 0.015654999970138306,
+     "trainMs": 2.960613000027479,
+     "msPerEpoch": 0.02960613000027479,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.976267999997617
+    },
+    {
+     "transferInMs": 0.018423000028633396,
+     "trainMs": 3.1831430000011096,
+     "msPerEpoch": 0.031831430000011096,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.201566000029743
+    },
+    {
+     "transferInMs": 0.02001699999709672,
+     "trainMs": 2.889781000021685,
+     "msPerEpoch": 0.02889781000021685,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.9097980000187817
+    },
+    {
+     "transferInMs": 0.012631999993573118,
+     "trainMs": 2.8065850000302817,
+     "msPerEpoch": 0.028065850000302817,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.819217000023855
+    }
+   ],
+   "median": {
+    "transferInMs": 0.015598000004501955,
+    "trainMs": 3.0181620000462317,
+    "msPerEpoch": 0.030181620000462317,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 3.0347289999781424
+   },
+   "mse": 0.2057079038499379,
+   "r2": 0.994207787747862,
+   "thetaHead": [
+    -0.7358999252319336,
+    -0.5707152485847473,
+    -0.5118995904922485,
+    -0.1934393048286438,
+    0.8268109560012817
+   ],
+   "thetaNorm": 6.213071346282959
+  },
+  {
+   "platform": "python-numpy",
+   "dataset": "synthetic",
+   "n": 1000,
+   "d": 100,
+   "p": 101,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.0008010000556168961,
+     "trainMs": 1.954495999939354,
+     "msPerEpoch": 0.01954495999939354,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1.955296999994971
+    },
+    {
+     "transferInMs": 0.0025479999976596446,
+     "trainMs": 1.9249160000072152,
+     "msPerEpoch": 0.019249160000072152,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1.9274640000048748
+    },
+    {
+     "transferInMs": 0.0012059999789926223,
+     "trainMs": 1.9930290000047535,
+     "msPerEpoch": 0.019930290000047535,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1.994234999983746
+    },
+    {
+     "transferInMs": 0.001311999994868529,
+     "trainMs": 1.9202589999167685,
+     "msPerEpoch": 0.019202589999167685,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1.921570999911637
+    },
+    {
+     "transferInMs": 0.0009510000609225244,
+     "trainMs": 1.853940999922088,
+     "msPerEpoch": 0.01853940999922088,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1.8548919999830105
+    },
+    {
+     "transferInMs": 0.00398999998196814,
+     "trainMs": 1.8743470000117668,
+     "msPerEpoch": 0.018743470000117668,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1.878336999993735
+    },
+    {
+     "transferInMs": 0.0032299999475071672,
+     "trainMs": 1.9678419999991092,
+     "msPerEpoch": 0.019678419999991092,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1.9710719999466164
+    },
+    {
+     "transferInMs": 0.004471000011108117,
+     "trainMs": 2.0365809999702833,
+     "msPerEpoch": 0.020365809999702833,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.0410519999813914
+    },
+    {
+     "transferInMs": 0.0027850001060869545,
+     "trainMs": 2.0425889999842184,
+     "msPerEpoch": 0.020425889999842184,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2.0453740000903053
+    },
+    {
+     "transferInMs": 0.0014370000371854985,
+     "trainMs": 1.9899190000387534,
+     "msPerEpoch": 0.019899190000387534,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1.991356000075939
+    }
+   ],
+   "median": {
+    "transferInMs": 0.0019925000174225715,
+    "trainMs": 1.9611689999692317,
+    "msPerEpoch": 0.019611689999692317,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 1.9631844999707937
+   },
+   "mse": 0.20570789424783206,
+   "r2": 0.9942077880182328,
+   "thetaHead": [
+    -0.7358999252319336,
+    -0.5707152485847473,
+    -0.5118996500968933,
+    -0.1934392750263214,
+    0.8268109560012817
+   ],
+   "thetaNorm": 6.213071346282959
+  },
+  {
+   "platform": "python-tensorflow",
+   "dataset": "synthetic",
+   "n": 10000,
+   "d": 2,
+   "p": 3,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.6980150000117646,
+     "trainMs": 36.99883399997361,
+     "msPerEpoch": 0.3699883399997361,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 37.69684899998538
+    },
+    {
+     "transferInMs": 0.6720289999293527,
+     "trainMs": 30.055611999955545,
+     "msPerEpoch": 0.30055611999955545,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 30.727640999884898
+    },
+    {
+     "transferInMs": 0.8888520000027711,
+     "trainMs": 36.832075000006625,
+     "msPerEpoch": 0.36832075000006625,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 37.7209270000094
+    },
+    {
+     "transferInMs": 0.8042189999741822,
+     "trainMs": 35.11820799997167,
+     "msPerEpoch": 0.35118207999971673,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 35.922426999945856
+    },
+    {
+     "transferInMs": 1.112468999963312,
+     "trainMs": 35.99401300004956,
+     "msPerEpoch": 0.35994013000049563,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 37.106482000012875
+    },
+    {
+     "transferInMs": 0.9482809999781239,
+     "trainMs": 35.155295999970804,
+     "msPerEpoch": 0.35155295999970804,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 36.10357699994893
+    },
+    {
+     "transferInMs": 0.9602420000192069,
+     "trainMs": 37.13207300006616,
+     "msPerEpoch": 0.37132073000066157,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 38.092315000085364
+    },
+    {
+     "transferInMs": 0.9647560000303201,
+     "trainMs": 29.49524600001041,
+     "msPerEpoch": 0.2949524600001041,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 30.46000200004073
+    },
+    {
+     "transferInMs": 0.6732730000749143,
+     "trainMs": 26.723746000016035,
+     "msPerEpoch": 0.26723746000016035,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 27.39701900009095
+    },
+    {
+     "transferInMs": 0.7083149999971283,
+     "trainMs": 27.417558000024655,
+     "msPerEpoch": 0.27417558000024655,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 28.125873000021784
+    }
+   ],
+   "median": {
+    "transferInMs": 0.8465354999884767,
+    "trainMs": 35.13675199997124,
+    "msPerEpoch": 0.3513675199997124,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 36.01300199994739
+   },
+   "mse": 0.2439018172416022,
+   "r2": 0.7751814373287178,
+   "thetaHead": [
+    -0.7226831316947937,
+    -0.5802919268608093,
+    0.9963719248771667
+   ],
+   "thetaNorm": 1.360796332359314
+  },
+  {
+   "platform": "python-torch",
+   "dataset": "synthetic",
+   "n": 10000,
+   "d": 2,
+   "p": 3,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.00900200006981322,
+     "trainMs": 8.13683299998047,
+     "msPerEpoch": 0.0813683299998047,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 8.145835000050283
+    },
+    {
+     "transferInMs": 0.010285000030307856,
+     "trainMs": 8.41033000006064,
+     "msPerEpoch": 0.0841033000006064,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 8.420615000090947
+    },
+    {
+     "transferInMs": 0.008135000030051742,
+     "trainMs": 8.604988000001867,
+     "msPerEpoch": 0.08604988000001867,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 8.61312300003192
+    },
+    {
+     "transferInMs": 0.0079090000326687,
+     "trainMs": 8.499304999986634,
+     "msPerEpoch": 0.08499304999986634,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 8.507214000019303
+    },
+    {
+     "transferInMs": 0.006324999958451372,
+     "trainMs": 8.676320000063242,
+     "msPerEpoch": 0.08676320000063242,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 8.682645000021694
+    },
+    {
+     "transferInMs": 0.006499999926745659,
+     "trainMs": 8.904712000003201,
+     "msPerEpoch": 0.08904712000003201,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 8.911211999929947
+    },
+    {
+     "transferInMs": 0.005934000000706874,
+     "trainMs": 9.251509000023361,
+     "msPerEpoch": 0.09251509000023361,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.257443000024068
+    },
+    {
+     "transferInMs": 0.0058750000562213245,
+     "trainMs": 9.207836999962637,
+     "msPerEpoch": 0.09207836999962637,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.213712000018859
+    },
+    {
+     "transferInMs": 0.005739000016546925,
+     "trainMs": 9.105016000034993,
+     "msPerEpoch": 0.09105016000034993,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.11075500005154
+    },
+    {
+     "transferInMs": 0.0058880000324279536,
+     "trainMs": 8.795183000074758,
+     "msPerEpoch": 0.08795183000074758,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 8.801071000107186
+    }
+   ],
+   "median": {
+    "transferInMs": 0.006412499942598515,
+    "trainMs": 8.735751500069,
+    "msPerEpoch": 0.08735751500069,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 8.74185800006444
+   },
+   "mse": 0.24390181746274403,
+   "r2": 0.7751814371248785,
+   "thetaHead": [
+    -0.7226831316947937,
+    -0.5802919268608093,
+    0.9963719248771667
+   ],
+   "thetaNorm": 1.360796332359314
+  },
+  {
+   "platform": "python-numpy",
+   "dataset": "synthetic",
+   "n": 10000,
+   "d": 2,
+   "p": 3,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.0005430000555861625,
+     "trainMs": 1.6216929999472995,
+     "msPerEpoch": 0.016216929999472995,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1.6222360000028857
+    },
+    {
+     "transferInMs": 0.0008519999710188131,
+     "trainMs": 1.5646969999352223,
+     "msPerEpoch": 0.015646969999352223,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1.565548999906241
+    },
+    {
+     "transferInMs": 0.0008040000238906941,
+     "trainMs": 1.4731249999613283,
+     "msPerEpoch": 0.014731249999613283,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1.473928999985219
+    },
+    {
+     "transferInMs": 0.0006930000608917908,
+     "trainMs": 1.4952010000115479,
+     "msPerEpoch": 0.014952010000115479,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1.4958940000724397
+    },
+    {
+     "transferInMs": 0.0006800000846851617,
+     "trainMs": 1.4280479999797535,
+     "msPerEpoch": 0.014280479999797535,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1.4287280000644387
+    },
+    {
+     "transferInMs": 0.0007249999498526449,
+     "trainMs": 1.4914959999714483,
+     "msPerEpoch": 0.014914959999714483,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1.492220999921301
+    },
+    {
+     "transferInMs": 0.0006510000503112678,
+     "trainMs": 1.425650999976824,
+     "msPerEpoch": 0.014256509999768241,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1.4263020000271354
+    },
+    {
+     "transferInMs": 0.0007160000450312509,
+     "trainMs": 1.4225659999738127,
+     "msPerEpoch": 0.014225659999738127,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1.423282000018844
+    },
+    {
+     "transferInMs": 0.0009340000133306603,
+     "trainMs": 1.478393000070355,
+     "msPerEpoch": 0.014783930000703549,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1.4793270000836856
+    },
+    {
+     "transferInMs": 0.0006650000159424962,
+     "trainMs": 1.421437000090009,
+     "msPerEpoch": 0.01421437000090009,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1.4221020001059514
+    }
+   ],
+   "median": {
+    "transferInMs": 0.0007045000529615209,
+    "trainMs": 1.4757590000158416,
+    "msPerEpoch": 0.014757590000158416,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 1.4766280000344523
+   },
+   "mse": 0.2439018172416022,
+   "r2": 0.7751814373287178,
+   "thetaHead": [
+    -0.7226831316947937,
+    -0.5802919268608093,
+    0.9963719248771667
+   ],
+   "thetaNorm": 1.360796332359314
+  },
+  {
+   "platform": "python-tensorflow",
+   "dataset": "synthetic",
+   "n": 10000,
+   "d": 5,
+   "p": 6,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.6986920000144892,
+     "trainMs": 32.442361999983405,
+     "msPerEpoch": 0.32442361999983405,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 33.141053999997894
+    },
+    {
+     "transferInMs": 0.9815539999635803,
+     "trainMs": 30.461792999972204,
+     "msPerEpoch": 0.30461792999972204,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 31.443346999935784
+    },
+    {
+     "transferInMs": 0.6258070000058069,
+     "trainMs": 27.272157999959745,
+     "msPerEpoch": 0.27272157999959745,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 27.897964999965552
+    },
+    {
+     "transferInMs": 0.709058999973422,
+     "trainMs": 33.11109799994938,
+     "msPerEpoch": 0.3311109799994938,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 33.8201569999228
+    },
+    {
+     "transferInMs": 0.7397350000246661,
+     "trainMs": 28.130893000025026,
+     "msPerEpoch": 0.28130893000025026,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 28.87062800004969
+    },
+    {
+     "transferInMs": 0.7325259999788614,
+     "trainMs": 33.87794900004337,
+     "msPerEpoch": 0.3387794900004337,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 34.610475000022234
+    },
+    {
+     "transferInMs": 0.75836399992113,
+     "trainMs": 28.701328000011017,
+     "msPerEpoch": 0.28701328000011017,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 29.459691999932147
+    },
+    {
+     "transferInMs": 0.7997589999604315,
+     "trainMs": 27.26839000001746,
+     "msPerEpoch": 0.2726839000001746,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 28.068148999977893
+    },
+    {
+     "transferInMs": 0.6988000000092143,
+     "trainMs": 29.99192800007222,
+     "msPerEpoch": 0.2999192800007222,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 30.690728000081435
+    },
+    {
+     "transferInMs": 0.7462989999567071,
+     "trainMs": 31.960744000002705,
+     "msPerEpoch": 0.31960744000002705,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 32.70704299995941
+    }
+   ],
+   "median": {
+    "transferInMs": 0.7361305000017637,
+    "trainMs": 30.226860500022212,
+    "msPerEpoch": 0.3022686050002221,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 31.06703750000861
+   },
+   "mse": 0.2437392319311758,
+   "r2": 0.8821343860392669,
+   "thetaHead": [
+    -0.7187646627426147,
+    -0.5784883499145508,
+    -0.5160792469978333,
+    -0.18070797622203827,
+    0.8219982981681824
+   ],
+   "thetaNorm": 1.6788990497589111
+  },
+  {
+   "platform": "python-torch",
+   "dataset": "synthetic",
+   "n": 10000,
+   "d": 5,
+   "p": 6,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.009407000106875785,
+     "trainMs": 9.259788999997909,
+     "msPerEpoch": 0.09259788999997909,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.269196000104785
+    },
+    {
+     "transferInMs": 0.026895000019067083,
+     "trainMs": 8.583114000089154,
+     "msPerEpoch": 0.08583114000089154,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 8.61000900010822
+    },
+    {
+     "transferInMs": 0.013315000046532077,
+     "trainMs": 8.514149999996334,
+     "msPerEpoch": 0.08514149999996334,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 8.527465000042866
+    },
+    {
+     "transferInMs": 0.01683499999671767,
+     "trainMs": 8.462505000011333,
+     "msPerEpoch": 0.08462505000011333,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 8.479340000008051
+    },
+    {
+     "transferInMs": 0.012954000112586073,
+     "trainMs": 8.573213999966356,
+     "msPerEpoch": 0.08573213999966356,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 8.586168000078942
+    },
+    {
+     "transferInMs": 0.014662000012322096,
+     "trainMs": 8.57650199998261,
+     "msPerEpoch": 0.08576501999982611,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 8.591163999994933
+    },
+    {
+     "transferInMs": 0.01212899996971828,
+     "trainMs": 9.097615999962727,
+     "msPerEpoch": 0.09097615999962727,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.109744999932445
+    },
+    {
+     "transferInMs": 0.012510000033216784,
+     "trainMs": 8.522642000002634,
+     "msPerEpoch": 0.08522642000002634,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 8.53515200003585
+    },
+    {
+     "transferInMs": 0.013689000070371549,
+     "trainMs": 8.624957999927574,
+     "msPerEpoch": 0.08624957999927574,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 8.638646999997945
+    },
+    {
+     "transferInMs": 0.018136999983653368,
+     "trainMs": 8.485225000072205,
+     "msPerEpoch": 0.08485225000072205,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 8.503362000055859
+    }
+   ],
+   "median": {
+    "transferInMs": 0.013502000058451813,
+    "trainMs": 8.574857999974483,
+    "msPerEpoch": 0.08574857999974483,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 8.588666000036937
+   },
+   "mse": 0.24373923185398524,
+   "r2": 0.8821343860765941,
+   "thetaHead": [
+    -0.7187646627426147,
+    -0.578488290309906,
+    -0.5160792469978333,
+    -0.18070797622203827,
+    0.8219982981681824
+   ],
+   "thetaNorm": 1.6788990497589111
+  },
+  {
+   "platform": "python-numpy",
+   "dataset": "synthetic",
+   "n": 10000,
+   "d": 5,
+   "p": 6,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.00041399994188395794,
+     "trainMs": 3.559719000008954,
+     "msPerEpoch": 0.03559719000008954,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.560132999950838
+    },
+    {
+     "transferInMs": 0.001954000026671565,
+     "trainMs": 3.5452670000495345,
+     "msPerEpoch": 0.035452670000495345,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.547221000076206
+    },
+    {
+     "transferInMs": 0.0009739999313751468,
+     "trainMs": 3.4877370000003793,
+     "msPerEpoch": 0.03487737000000379,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.4887109999317545
+    },
+    {
+     "transferInMs": 0.000684000042383559,
+     "trainMs": 3.454690000012306,
+     "msPerEpoch": 0.03454690000012306,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.4553740000546895
+    },
+    {
+     "transferInMs": 0.0007569999525003368,
+     "trainMs": 3.4503480000012132,
+     "msPerEpoch": 0.03450348000001213,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.4511049999537136
+    },
+    {
+     "transferInMs": 0.0007649999815839692,
+     "trainMs": 3.54410900001767,
+     "msPerEpoch": 0.0354410900001767,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.544873999999254
+    },
+    {
+     "transferInMs": 0.001612999994904385,
+     "trainMs": 3.4810089999837146,
+     "msPerEpoch": 0.034810089999837146,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.482621999978619
+    },
+    {
+     "transferInMs": 0.0009139999974649982,
+     "trainMs": 3.4976969999434004,
+     "msPerEpoch": 0.034976969999434004,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.4986109999408654
+    },
+    {
+     "transferInMs": 0.0008010000556168961,
+     "trainMs": 3.4534979999989446,
+     "msPerEpoch": 0.034534979999989446,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.4542990000545615
+    },
+    {
+     "transferInMs": 0.0009599999657439184,
+     "trainMs": 3.4586689999969167,
+     "msPerEpoch": 0.03458668999996917,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.4596289999626606
+    }
+   ],
+   "median": {
+    "transferInMs": 0.0008575000265409471,
+    "trainMs": 3.484372999992047,
+    "msPerEpoch": 0.03484372999992047,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 3.4856664999551867
+   },
+   "mse": 0.24373923119058433,
+   "r2": 0.8821343863973966,
+   "thetaHead": [
+    -0.7187646627426147,
+    -0.5784883499145508,
+    -0.5160792469978333,
+    -0.18070796132087708,
+    0.8219982981681824
+   ],
+   "thetaNorm": 1.6788990497589111
+  },
+  {
+   "platform": "python-tensorflow",
+   "dataset": "synthetic",
+   "n": 10000,
+   "d": 10,
+   "p": 11,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.7098700000369718,
+     "trainMs": 27.65354899997874,
+     "msPerEpoch": 0.2765354899997874,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 28.36341900001571
+    },
+    {
+     "transferInMs": 0.8944069999188287,
+     "trainMs": 25.34298500006571,
+     "msPerEpoch": 0.2534298500006571,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 26.23739199998454
+    },
+    {
+     "transferInMs": 0.8547899999484798,
+     "trainMs": 24.956777999932456,
+     "msPerEpoch": 0.24956777999932456,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 25.811567999880936
+    },
+    {
+     "transferInMs": 0.8826099999623693,
+     "trainMs": 28.161857999975837,
+     "msPerEpoch": 0.28161857999975837,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 29.044467999938206
+    },
+    {
+     "transferInMs": 0.8068130000538076,
+     "trainMs": 31.075513000018873,
+     "msPerEpoch": 0.31075513000018873,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 31.88232600007268
+    },
+    {
+     "transferInMs": 0.8831910000708376,
+     "trainMs": 41.38201900002514,
+     "msPerEpoch": 0.4138201900002514,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 42.265210000095976
+    },
+    {
+     "transferInMs": 1.0743679999904998,
+     "trainMs": 40.79413400006615,
+     "msPerEpoch": 0.4079413400006615,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 41.86850200005665
+    },
+    {
+     "transferInMs": 0.8950669999876482,
+     "trainMs": 40.44583600000351,
+     "msPerEpoch": 0.4044583600000351,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 41.34090299999116
+    },
+    {
+     "transferInMs": 0.9352449999369128,
+     "trainMs": 30.91409500007103,
+     "msPerEpoch": 0.3091409500007103,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 31.849340000007942
+    },
+    {
+     "transferInMs": 0.915701999929297,
+     "trainMs": 30.236063000074864,
+     "msPerEpoch": 0.30236063000074864,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 31.15176500000416
+    }
+   ],
+   "median": {
+    "transferInMs": 0.8887989999948331,
+    "trainMs": 30.575079000072947,
+    "msPerEpoch": 0.30575079000072947,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 31.50055250000605
+   },
+   "mse": 0.24351744817041399,
+   "r2": 0.9502798207515036,
+   "thetaHead": [
+    -0.7162914276123047,
+    -0.5862284302711487,
+    -0.5203065276145935,
+    -0.19276203215122223,
+    0.8088088035583496
+   ],
+   "thetaNorm": 2.3765859603881836
+  },
+  {
+   "platform": "python-torch",
+   "dataset": "synthetic",
+   "n": 10000,
+   "d": 10,
+   "p": 11,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.018187000023317523,
+     "trainMs": 9.299577999968278,
+     "msPerEpoch": 0.09299577999968278,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.317764999991596
+    },
+    {
+     "transferInMs": 0.02319300006092817,
+     "trainMs": 9.36302100001285,
+     "msPerEpoch": 0.0936302100001285,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.386214000073778
+    },
+    {
+     "transferInMs": 0.01862200008417858,
+     "trainMs": 9.972097999934704,
+     "msPerEpoch": 0.09972097999934704,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.990720000018882
+    },
+    {
+     "transferInMs": 0.0408260000313021,
+     "trainMs": 10.080463000008422,
+     "msPerEpoch": 0.10080463000008422,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 10.121289000039724
+    },
+    {
+     "transferInMs": 0.016381000023102388,
+     "trainMs": 10.25668299996596,
+     "msPerEpoch": 0.1025668299996596,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 10.273063999989063
+    },
+    {
+     "transferInMs": 0.009922000003825815,
+     "trainMs": 9.809409000013147,
+     "msPerEpoch": 0.09809409000013147,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.819331000016973
+    },
+    {
+     "transferInMs": 0.01580800005740457,
+     "trainMs": 9.663001999911103,
+     "msPerEpoch": 0.09663001999911103,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.678809999968507
+    },
+    {
+     "transferInMs": 0.01829200004976883,
+     "trainMs": 10.08988999990379,
+     "msPerEpoch": 0.1008988999990379,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 10.108181999953558
+    },
+    {
+     "transferInMs": 0.01055400002769602,
+     "trainMs": 10.032235000039691,
+     "msPerEpoch": 0.10032235000039691,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 10.042789000067387
+    },
+    {
+     "transferInMs": 0.021583999910035345,
+     "trainMs": 9.747911000090426,
+     "msPerEpoch": 0.09747911000090426,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.769495000000461
+    }
+   ],
+   "median": {
+    "transferInMs": 0.018239500036543177,
+    "trainMs": 9.890753499973925,
+    "msPerEpoch": 0.09890753499973925,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 9.905025500017928
+   },
+   "mse": 0.24351744745607037,
+   "r2": 0.9502798208973547,
+   "thetaHead": [
+    -0.7162913680076599,
+    -0.5862283706665039,
+    -0.5203065276145935,
+    -0.19276203215122223,
+    0.8088088631629944
+   ],
+   "thetaNorm": 2.3765859603881836
+  },
+  {
+   "platform": "python-numpy",
+   "dataset": "synthetic",
+   "n": 10000,
+   "d": 10,
+   "p": 11,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.00038700000004610047,
+     "trainMs": 3.9388420000250335,
+     "msPerEpoch": 0.039388420000250335,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.9392290000250796
+    },
+    {
+     "transferInMs": 0.0015800000028320937,
+     "trainMs": 3.8830259999258487,
+     "msPerEpoch": 0.03883025999925849,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.884605999928681
+    },
+    {
+     "transferInMs": 0.0006949999260541517,
+     "trainMs": 4.143185000089034,
+     "msPerEpoch": 0.041431850000890336,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 4.143880000015088
+    },
+    {
+     "transferInMs": 0.0039990000004763715,
+     "trainMs": 4.1170239999246405,
+     "msPerEpoch": 0.041170239999246405,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 4.121022999925117
+    },
+    {
+     "transferInMs": 0.00381899997137225,
+     "trainMs": 3.8870189999897775,
+     "msPerEpoch": 0.038870189999897775,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.8908379999611498
+    },
+    {
+     "transferInMs": 0.0010290000318491366,
+     "trainMs": 3.859045000012884,
+     "msPerEpoch": 0.03859045000012884,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.860074000044733
+    },
+    {
+     "transferInMs": 0.000930000055632263,
+     "trainMs": 3.931555000008302,
+     "msPerEpoch": 0.03931555000008302,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.9324850000639344
+    },
+    {
+     "transferInMs": 0.0010180000344917062,
+     "trainMs": 3.877401999943686,
+     "msPerEpoch": 0.03877401999943686,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.8784199999781777
+    },
+    {
+     "transferInMs": 0.0009810000847210176,
+     "trainMs": 3.8731939999934184,
+     "msPerEpoch": 0.038731939999934184,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.8741750000781394
+    },
+    {
+     "transferInMs": 0.0008279999974547536,
+     "trainMs": 3.8376610000341316,
+     "msPerEpoch": 0.038376610000341316,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.8384890000315863
+    }
+   ],
+   "median": {
+    "transferInMs": 0.000999500059606362,
+    "trainMs": 3.885022499957813,
+    "msPerEpoch": 0.03885022499957813,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 3.8877219999449153
+   },
+   "mse": 0.24351744572102152,
+   "r2": 0.9502798212516084,
+   "thetaHead": [
+    -0.7162914276123047,
+    -0.5862284302711487,
+    -0.5203065276145935,
+    -0.19276203215122223,
+    0.8088088035583496
+   ],
+   "thetaNorm": 2.3765859603881836
+  },
+  {
+   "platform": "python-tensorflow",
+   "dataset": "synthetic",
+   "n": 10000,
+   "d": 20,
+   "p": 21,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.8573709999382118,
+     "trainMs": 35.07927800001198,
+     "msPerEpoch": 0.3507927800001198,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 35.936648999950194
+    },
+    {
+     "transferInMs": 1.0294480000538897,
+     "trainMs": 38.150218999930985,
+     "msPerEpoch": 0.38150218999930985,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 39.179666999984875
+    },
+    {
+     "transferInMs": 1.376651999976275,
+     "trainMs": 40.75921699995888,
+     "msPerEpoch": 0.4075921699995888,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 42.135868999935155
+    },
+    {
+     "transferInMs": 1.2518799999270414,
+     "trainMs": 44.29837599991515,
+     "msPerEpoch": 0.4429837599991515,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 45.55025599984219
+    },
+    {
+     "transferInMs": 1.2684159999025724,
+     "trainMs": 35.4485369999793,
+     "msPerEpoch": 0.35448536999979297,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 36.71695299988187
+    },
+    {
+     "transferInMs": 1.050154000040493,
+     "trainMs": 36.2351609999223,
+     "msPerEpoch": 0.362351609999223,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 37.28531499996279
+    },
+    {
+     "transferInMs": 1.01292099998318,
+     "trainMs": 34.16072400000303,
+     "msPerEpoch": 0.3416072400000303,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 35.17364499998621
+    },
+    {
+     "transferInMs": 1.0087460000249848,
+     "trainMs": 34.775135000018054,
+     "msPerEpoch": 0.34775135000018054,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 35.78388100004304
+    },
+    {
+     "transferInMs": 1.011169999969752,
+     "trainMs": 33.569574000011926,
+     "msPerEpoch": 0.33569574000011926,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 34.58074399998168
+    },
+    {
+     "transferInMs": 0.9569549999923765,
+     "trainMs": 31.485114000020076,
+     "msPerEpoch": 0.31485114000020076,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 32.44206900001245
+    }
+   ],
+   "median": {
+    "transferInMs": 1.021184500018535,
+    "trainMs": 35.26390749999564,
+    "msPerEpoch": 0.3526390749999564,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 36.32680099991603
+   },
+   "mse": 0.24340686243593526,
+   "r2": 0.9690938291665767,
+   "thetaHead": [
+    -0.7216501235961914,
+    -0.5792858600616455,
+    -0.5204999446868896,
+    -0.2042803317308426,
+    0.8136876225471497
+   ],
+   "thetaNorm": 2.8892788887023926
+  },
+  {
+   "platform": "python-torch",
+   "dataset": "synthetic",
+   "n": 10000,
+   "d": 20,
+   "p": 21,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.011974000017289654,
+     "trainMs": 8.963701999959994,
+     "msPerEpoch": 0.08963701999959994,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 8.975675999977284
+    },
+    {
+     "transferInMs": 0.020338000012998236,
+     "trainMs": 9.013035000066338,
+     "msPerEpoch": 0.09013035000066338,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.033373000079337
+    },
+    {
+     "transferInMs": 0.014200999999047781,
+     "trainMs": 9.071227000049475,
+     "msPerEpoch": 0.09071227000049475,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.085428000048523
+    },
+    {
+     "transferInMs": 0.009525999985271483,
+     "trainMs": 9.129368000003524,
+     "msPerEpoch": 0.09129368000003524,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.138893999988795
+    },
+    {
+     "transferInMs": 0.008672000035403471,
+     "trainMs": 9.121504000063396,
+     "msPerEpoch": 0.09121504000063396,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.1301760000988
+    },
+    {
+     "transferInMs": 0.008450999985143426,
+     "trainMs": 9.009041000012985,
+     "msPerEpoch": 0.09009041000012985,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.017491999998128
+    },
+    {
+     "transferInMs": 0.01700500001788896,
+     "trainMs": 8.887544999993224,
+     "msPerEpoch": 0.08887544999993224,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 8.904550000011113
+    },
+    {
+     "transferInMs": 0.009771000009095587,
+     "trainMs": 9.122396000066146,
+     "msPerEpoch": 0.09122396000066146,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.132167000075242
+    },
+    {
+     "transferInMs": 0.010556999995969818,
+     "trainMs": 9.092662000057317,
+     "msPerEpoch": 0.09092662000057317,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.103219000053286
+    },
+    {
+     "transferInMs": 0.007826999990356853,
+     "trainMs": 9.007520999944063,
+     "msPerEpoch": 0.09007520999944063,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.01534799993442
+    }
+   ],
+   "median": {
+    "transferInMs": 0.010164000002532703,
+    "trainMs": 9.042131000057907,
+    "msPerEpoch": 0.09042131000057907,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 9.05940050006393
+   },
+   "mse": 0.2434068603857262,
+   "r2": 0.9690938294268986,
+   "thetaHead": [
+    -0.7216501235961914,
+    -0.5792858600616455,
+    -0.5204999446868896,
+    -0.2042803317308426,
+    0.8136876225471497
+   ],
+   "thetaNorm": 2.8892788887023926
+  },
+  {
+   "platform": "python-numpy",
+   "dataset": "synthetic",
+   "n": 10000,
+   "d": 20,
+   "p": 21,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.0008789999128566706,
+     "trainMs": 4.189283000073374,
+     "msPerEpoch": 0.04189283000073374,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 4.1901619999862305
+    },
+    {
+     "transferInMs": 0.002386999994996586,
+     "trainMs": 4.218755000010788,
+     "msPerEpoch": 0.042187550000107876,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 4.221142000005784
+    },
+    {
+     "transferInMs": 0.0012250000054336851,
+     "trainMs": 4.206696999972337,
+     "msPerEpoch": 0.04206696999972337,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 4.207921999977771
+    },
+    {
+     "transferInMs": 0.0021170000081838225,
+     "trainMs": 3.997006000076908,
+     "msPerEpoch": 0.03997006000076908,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.999123000085092
+    },
+    {
+     "transferInMs": 0.000951999936660286,
+     "trainMs": 3.96037999996679,
+     "msPerEpoch": 0.0396037999996679,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.96133199990345
+    },
+    {
+     "transferInMs": 0.0008700000080352766,
+     "trainMs": 3.965808000089055,
+     "msPerEpoch": 0.03965808000089055,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.9666780000970903
+    },
+    {
+     "transferInMs": 0.0008509999815942138,
+     "trainMs": 3.951092999955108,
+     "msPerEpoch": 0.03951092999955108,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.9519439999367023
+    },
+    {
+     "transferInMs": 0.0009259999842470279,
+     "trainMs": 3.9313370000400027,
+     "msPerEpoch": 0.03931337000040003,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.9322630000242498
+    },
+    {
+     "transferInMs": 0.0007559999630757375,
+     "trainMs": 3.949948000013137,
+     "msPerEpoch": 0.03949948000013137,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.950703999976213
+    },
+    {
+     "transferInMs": 0.0008120000529743265,
+     "trainMs": 3.940057999898272,
+     "msPerEpoch": 0.03940057999898272,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3.9408699999512464
+    }
+   ],
+   "median": {
+    "transferInMs": 0.0009024999485518492,
+    "trainMs": 3.9630940000279224,
+    "msPerEpoch": 0.039630940000279224,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 3.9640050000002702
+   },
+   "mse": 0.24340686107468992,
+   "r2": 0.9690938293394186,
+   "thetaHead": [
+    -0.7216501235961914,
+    -0.5792858600616455,
+    -0.5204999446868896,
+    -0.2042803317308426,
+    0.8136876225471497
+   ],
+   "thetaNorm": 2.8892788887023926
+  },
+  {
+   "platform": "python-tensorflow",
+   "dataset": "synthetic",
+   "n": 10000,
+   "d": 50,
+   "p": 51,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 1.1026109999647815,
+     "trainMs": 38.22395600002437,
+     "msPerEpoch": 0.3822395600002437,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 39.326566999989154
+    },
+    {
+     "transferInMs": 1.5002979999962918,
+     "trainMs": 43.0051440000625,
+     "msPerEpoch": 0.430051440000625,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 44.50544200005879
+    },
+    {
+     "transferInMs": 1.3863100000435225,
+     "trainMs": 42.48847500002739,
+     "msPerEpoch": 0.4248847500002739,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 43.874785000070915
+    },
+    {
+     "transferInMs": 1.4023599999291037,
+     "trainMs": 43.440893000024516,
+     "msPerEpoch": 0.43440893000024516,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 44.84325299995362
+    },
+    {
+     "transferInMs": 1.4136720000124114,
+     "trainMs": 45.97330499996133,
+     "msPerEpoch": 0.4597330499996133,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 47.38697699997374
+    },
+    {
+     "transferInMs": 1.730780999992021,
+     "trainMs": 45.21771700001409,
+     "msPerEpoch": 0.4521771700001409,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 46.94849800000611
+    },
+    {
+     "transferInMs": 1.3109469999790235,
+     "trainMs": 39.778315999910774,
+     "msPerEpoch": 0.39778315999910774,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 41.0892629998898
+    },
+    {
+     "transferInMs": 1.4206490000105987,
+     "trainMs": 41.79982900006962,
+     "msPerEpoch": 0.4179982900006962,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 43.22047800008022
+    },
+    {
+     "transferInMs": 1.4706020000403441,
+     "trainMs": 40.3467889999547,
+     "msPerEpoch": 0.40346788999954697,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 41.81739099999504
+    },
+    {
+     "transferInMs": 1.2973579999879803,
+     "trainMs": 42.756375999942975,
+     "msPerEpoch": 0.42756375999942975,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 44.053733999930955
+    }
+   ],
+   "median": {
+    "transferInMs": 1.4080159999707575,
+    "trainMs": 42.622425499985184,
+    "msPerEpoch": 0.42622425499985184,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 43.964259500000935
+   },
+   "mse": 0.2427058027827153,
+   "r2": 0.9874538574879509,
+   "thetaHead": [
+    -0.717441737651825,
+    -0.5817159414291382,
+    -0.5140467882156372,
+    -0.18746358156204224,
+    0.8199988007545471
+   ],
+   "thetaNorm": 4.431071758270264
+  },
+  {
+   "platform": "python-torch",
+   "dataset": "synthetic",
+   "n": 10000,
+   "d": 50,
+   "p": 51,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.015529000052083575,
+     "trainMs": 9.921597000015936,
+     "msPerEpoch": 0.09921597000015936,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.93712600006802
+    },
+    {
+     "transferInMs": 0.016019999975469545,
+     "trainMs": 10.018021999940174,
+     "msPerEpoch": 0.10018021999940174,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 10.034041999915644
+    },
+    {
+     "transferInMs": 0.014824999993834354,
+     "trainMs": 9.801352000067709,
+     "msPerEpoch": 0.09801352000067709,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.816177000061543
+    },
+    {
+     "transferInMs": 0.019301999941490067,
+     "trainMs": 9.906828999987738,
+     "msPerEpoch": 0.09906828999987738,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.926130999929228
+    },
+    {
+     "transferInMs": 0.01719800002319971,
+     "trainMs": 10.259086000019124,
+     "msPerEpoch": 0.10259086000019124,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 10.276284000042324
+    },
+    {
+     "transferInMs": 0.02019800001562544,
+     "trainMs": 9.80106400004388,
+     "msPerEpoch": 0.0980106400004388,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.821262000059505
+    },
+    {
+     "transferInMs": 0.01643600000988954,
+     "trainMs": 9.657117000074322,
+     "msPerEpoch": 0.09657117000074322,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.673553000084212
+    },
+    {
+     "transferInMs": 0.013553000030697149,
+     "trainMs": 10.291824999967503,
+     "msPerEpoch": 0.10291824999967503,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 10.3053779999982
+    },
+    {
+     "transferInMs": 0.02147499992588564,
+     "trainMs": 10.160629000097288,
+     "msPerEpoch": 0.10160629000097288,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 10.182104000023173
+    },
+    {
+     "transferInMs": 0.02247800000532152,
+     "trainMs": 10.05913199992392,
+     "msPerEpoch": 0.1005913199992392,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 10.081609999929242
+    }
+   ],
+   "median": {
+    "transferInMs": 0.016817000016544625,
+    "trainMs": 9.969809499978055,
+    "msPerEpoch": 0.09969809499978055,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 9.985583999991832
+   },
+   "mse": 0.242705798472141,
+   "r2": 0.9874538577107765,
+   "thetaHead": [
+    -0.717441737651825,
+    -0.5817159414291382,
+    -0.5140467882156372,
+    -0.18746358156204224,
+    0.8199988007545471
+   ],
+   "thetaNorm": 4.431071758270264
+  },
+  {
+   "platform": "python-numpy",
+   "dataset": "synthetic",
+   "n": 10000,
+   "d": 50,
+   "p": 51,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.0013830000398229458,
+     "trainMs": 9.47791999999481,
+     "msPerEpoch": 0.0947791999999481,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.479303000034633
+    },
+    {
+     "transferInMs": 0.0030630000082965125,
+     "trainMs": 9.438533999968968,
+     "msPerEpoch": 0.09438533999968968,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.441596999977264
+    },
+    {
+     "transferInMs": 0.003541000069162692,
+     "trainMs": 9.289273000035791,
+     "msPerEpoch": 0.09289273000035791,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.292814000104954
+    },
+    {
+     "transferInMs": 0.003290999984528753,
+     "trainMs": 9.292823000009776,
+     "msPerEpoch": 0.09292823000009776,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.296113999994304
+    },
+    {
+     "transferInMs": 0.0034030000506390934,
+     "trainMs": 9.42078599996421,
+     "msPerEpoch": 0.0942078599996421,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.424189000014849
+    },
+    {
+     "transferInMs": 0.003234999894630164,
+     "trainMs": 9.270673000060015,
+     "msPerEpoch": 0.09270673000060015,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.273907999954645
+    },
+    {
+     "transferInMs": 0.003736999929060403,
+     "trainMs": 9.10352400001102,
+     "msPerEpoch": 0.0910352400001102,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.107260999940081
+    },
+    {
+     "transferInMs": 0.00409100005072105,
+     "trainMs": 9.235998999997719,
+     "msPerEpoch": 0.09235998999997719,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.24009000004844
+    },
+    {
+     "transferInMs": 0.0031270000135918963,
+     "trainMs": 9.29748400005792,
+     "msPerEpoch": 0.0929748400005792,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.300611000071513
+    },
+    {
+     "transferInMs": 0.005224000005910057,
+     "trainMs": 9.271814000044287,
+     "msPerEpoch": 0.09271814000044287,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9.277038000050197
+    }
+   ],
+   "median": {
+    "transferInMs": 0.003347000017583923,
+    "trainMs": 9.291048000022784,
+    "msPerEpoch": 0.09291048000022784,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 9.29446400004963
+   },
+   "mse": 0.2427058081224134,
+   "r2": 0.987453857211927,
+   "thetaHead": [
+    -0.717441737651825,
+    -0.5817159414291382,
+    -0.5140467882156372,
+    -0.18746358156204224,
+    0.8199988603591919
+   ],
+   "thetaNorm": 4.431071758270264
+  },
+  {
+   "platform": "python-tensorflow",
+   "dataset": "synthetic",
+   "n": 10000,
+   "d": 100,
+   "p": 101,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 1.394279999999526,
+     "trainMs": 64.1399610000235,
+     "msPerEpoch": 0.641399610000235,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 65.53424100002303
+    },
+    {
+     "transferInMs": 2.213346999951682,
+     "trainMs": 58.36516199997277,
+     "msPerEpoch": 0.5836516199997277,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 60.57850899992445
+    },
+    {
+     "transferInMs": 2.1549470000081783,
+     "trainMs": 58.23555899996791,
+     "msPerEpoch": 0.5823555899996791,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 60.390505999976085
+    },
+    {
+     "transferInMs": 1.9880190000094444,
+     "trainMs": 62.73186099997474,
+     "msPerEpoch": 0.6273186099997474,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 64.71987999998419
+    },
+    {
+     "transferInMs": 1.880925000023126,
+     "trainMs": 62.00205800007552,
+     "msPerEpoch": 0.6200205800007552,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 63.88298300009865
+    },
+    {
+     "transferInMs": 1.8979889999855004,
+     "trainMs": 60.92890100001114,
+     "msPerEpoch": 0.6092890100001114,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 62.82688999999664
+    },
+    {
+     "transferInMs": 1.8946339999956763,
+     "trainMs": 61.63874499998201,
+     "msPerEpoch": 0.6163874499998201,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 63.533378999977685
+    },
+    {
+     "transferInMs": 1.9824349999453261,
+     "trainMs": 57.8841309999234,
+     "msPerEpoch": 0.578841309999234,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 59.866565999868726
+    },
+    {
+     "transferInMs": 2.005457999985083,
+     "trainMs": 58.62236199993731,
+     "msPerEpoch": 0.5862236199993731,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 60.627819999922394
+    },
+    {
+     "transferInMs": 1.9958960000394654,
+     "trainMs": 58.47770399998353,
+     "msPerEpoch": 0.5847770399998353,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 60.473600000023
+    }
+   ],
+   "median": {
+    "transferInMs": 1.9852269999773853,
+    "trainMs": 59.775631499974224,
+    "msPerEpoch": 0.5977563149997422,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 61.727354999959516
+   },
+   "mse": 0.24186132228627294,
+   "r2": 0.9937479191120253,
+   "thetaHead": [
+    -0.7245696783065796,
+    -0.5787354111671448,
+    -0.5174184441566467,
+    -0.1988442987203598,
+    0.8210710287094116
+   ],
+   "thetaNorm": 6.233563423156738
+  },
+  {
+   "platform": "python-torch",
+   "dataset": "synthetic",
+   "n": 10000,
+   "d": 100,
+   "p": 101,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.02547300005062425,
+     "trainMs": 15.868425000007846,
+     "msPerEpoch": 0.15868425000007846,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 15.89389800005847
+    },
+    {
+     "transferInMs": 0.03043100002741994,
+     "trainMs": 15.834475000019665,
+     "msPerEpoch": 0.15834475000019665,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 15.864906000047085
+    },
+    {
+     "transferInMs": 0.07564099996670848,
+     "trainMs": 15.890006999939033,
+     "msPerEpoch": 0.15890006999939033,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 15.965647999905741
+    },
+    {
+     "transferInMs": 0.03239200009375054,
+     "trainMs": 15.657116999932441,
+     "msPerEpoch": 0.1565711699993244,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 15.689509000026192
+    },
+    {
+     "transferInMs": 0.0326670000276863,
+     "trainMs": 15.720903999977054,
+     "msPerEpoch": 0.15720903999977054,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 15.75357100000474
+    },
+    {
+     "transferInMs": 0.028945000053681724,
+     "trainMs": 15.77169799998046,
+     "msPerEpoch": 0.1577169799998046,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 15.800643000034142
+    },
+    {
+     "transferInMs": 0.03126299998257309,
+     "trainMs": 15.928843999972742,
+     "msPerEpoch": 0.15928843999972742,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 15.960106999955315
+    },
+    {
+     "transferInMs": 0.03419500001200504,
+     "trainMs": 16.06323099997553,
+     "msPerEpoch": 0.1606323099997553,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 16.097425999987536
+    },
+    {
+     "transferInMs": 0.02936099997441488,
+     "trainMs": 15.47687799995856,
+     "msPerEpoch": 0.1547687799995856,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 15.506238999932975
+    },
+    {
+     "transferInMs": 0.07443200001944206,
+     "trainMs": 18.84371200003443,
+     "msPerEpoch": 0.1884371200003443,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 18.91814400005387
+    }
+   ],
+   "median": {
+    "transferInMs": 0.031827500038161816,
+    "trainMs": 15.851450000013756,
+    "msPerEpoch": 0.15851450000013756,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 15.879402000052778
+   },
+   "mse": 0.24186132062743396,
+   "r2": 0.993747919154906,
+   "thetaHead": [
+    -0.7245696783065796,
+    -0.5787354111671448,
+    -0.5174184441566467,
+    -0.1988442987203598,
+    0.8210710287094116
+   ],
+   "thetaNorm": 6.233563423156738
+  },
+  {
+   "platform": "python-numpy",
+   "dataset": "synthetic",
+   "n": 10000,
+   "d": 100,
+   "p": 101,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.0034409999898343813,
+     "trainMs": 29.13765300002069,
+     "msPerEpoch": 0.2913765300002069,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 29.141094000010526
+    },
+    {
+     "transferInMs": 0.009419999969395576,
+     "trainMs": 28.625480999949104,
+     "msPerEpoch": 0.28625480999949104,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 28.6349009999185
+    },
+    {
+     "transferInMs": 0.006574000053660711,
+     "trainMs": 28.82045899991681,
+     "msPerEpoch": 0.2882045899991681,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 28.82703299997047
+    },
+    {
+     "transferInMs": 0.008746000048631686,
+     "trainMs": 28.535003999991204,
+     "msPerEpoch": 0.28535003999991204,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 28.543750000039836
+    },
+    {
+     "transferInMs": 0.006524000013996556,
+     "trainMs": 28.709972999990896,
+     "msPerEpoch": 0.28709972999990896,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 28.716497000004892
+    },
+    {
+     "transferInMs": 0.006777000066904293,
+     "trainMs": 28.90650699998787,
+     "msPerEpoch": 0.2890650699998787,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 28.913284000054773
+    },
+    {
+     "transferInMs": 0.0077789999295418966,
+     "trainMs": 28.802248000033615,
+     "msPerEpoch": 0.28802248000033615,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 28.810026999963156
+    },
+    {
+     "transferInMs": 0.006278000000747852,
+     "trainMs": 28.723721999995178,
+     "msPerEpoch": 0.2872372199999518,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 28.729999999995925
+    },
+    {
+     "transferInMs": 0.006619000032515032,
+     "trainMs": 34.22458000000006,
+     "msPerEpoch": 0.3422458000000006,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 34.231199000032575
+    },
+    {
+     "transferInMs": 0.00797799998508708,
+     "trainMs": 29.186733000074128,
+     "msPerEpoch": 0.2918673300007413,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 29.194711000059215
+    }
+   ],
+   "median": {
+    "transferInMs": 0.0066980000497096626,
+    "trainMs": 28.811353499975212,
+    "msPerEpoch": 0.2881135349997521,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 28.818529999966813
+   },
+   "mse": 0.2418613267389881,
+   "r2": 0.9937479189969233,
+   "thetaHead": [
+    -0.7245696783065796,
+    -0.5787354111671448,
+    -0.5174184441566467,
+    -0.1988442987203598,
+    0.8210710287094116
+   ],
+   "thetaNorm": 6.233563423156738
+  },
+  {
+   "platform": "python-tensorflow",
+   "dataset": "synthetic",
+   "n": 100000,
+   "d": 2,
+   "p": 3,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 1.004771999987497,
+     "trainMs": 91.1798000000772,
+     "msPerEpoch": 0.9117980000007719,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 92.18457200006469
+    },
+    {
+     "transferInMs": 1.2600649999967573,
+     "trainMs": 92.20601999993505,
+     "msPerEpoch": 0.9220601999993505,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 93.46608499993181
+    },
+    {
+     "transferInMs": 1.1239689999911207,
+     "trainMs": 104.82434200002899,
+     "msPerEpoch": 1.04824342000029,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 105.94831100002011
+    },
+    {
+     "transferInMs": 1.1929730000019845,
+     "trainMs": 89.42363400001341,
+     "msPerEpoch": 0.8942363400001341,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 90.61660700001539
+    },
+    {
+     "transferInMs": 1.2777509999750691,
+     "trainMs": 86.35170200000175,
+     "msPerEpoch": 0.8635170200000175,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 87.62945299997682
+    },
+    {
+     "transferInMs": 1.3479130000177975,
+     "trainMs": 88.01736700002039,
+     "msPerEpoch": 0.8801736700002039,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 89.36528000003818
+    },
+    {
+     "transferInMs": 1.1775739999393409,
+     "trainMs": 96.2997419999283,
+     "msPerEpoch": 0.962997419999283,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 97.47731599986764
+    },
+    {
+     "transferInMs": 1.451451999969322,
+     "trainMs": 99.79158999999527,
+     "msPerEpoch": 0.9979158999999527,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 101.24304199996459
+    },
+    {
+     "transferInMs": 1.2639699999681397,
+     "trainMs": 88.30750399999943,
+     "msPerEpoch": 0.8830750399999943,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 89.57147399996757
+    },
+    {
+     "transferInMs": 1.1590569999953004,
+     "trainMs": 89.08307399997284,
+     "msPerEpoch": 0.8908307399997284,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 90.24213099996814
+    }
+   ],
+   "median": {
+    "transferInMs": 1.2265189999993709,
+    "trainMs": 90.3017170000453,
+    "msPerEpoch": 0.903017170000453,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 91.40058950004004
+   },
+   "mse": 0.2471661253876763,
+   "r2": 0.777822679645771,
+   "thetaHead": [
+    -0.7252023220062256,
+    -0.5811830163002014,
+    1.0022629499435425
+   ],
+   "thetaNorm": 1.3668296337127686
+  },
+  {
+   "platform": "python-torch",
+   "dataset": "synthetic",
+   "n": 100000,
+   "d": 2,
+   "p": 3,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.022930000000087603,
+     "trainMs": 79.33009500004573,
+     "msPerEpoch": 0.7933009500004573,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 79.35302500004582
+    },
+    {
+     "transferInMs": 0.04127699992295675,
+     "trainMs": 78.13830600002802,
+     "msPerEpoch": 0.7813830600002802,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 78.17958299995098
+    },
+    {
+     "transferInMs": 0.04348499999196065,
+     "trainMs": 68.02380299996003,
+     "msPerEpoch": 0.6802380299996003,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 68.06728799995199
+    },
+    {
+     "transferInMs": 0.04500700003973179,
+     "trainMs": 68.97023700003047,
+     "msPerEpoch": 0.6897023700003047,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 69.0152440000702
+    },
+    {
+     "transferInMs": 0.04177200003141479,
+     "trainMs": 72.6522610000302,
+     "msPerEpoch": 0.7265226100003019,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 72.69403300006161
+    },
+    {
+     "transferInMs": 0.03574600009415008,
+     "trainMs": 72.1318319999682,
+     "msPerEpoch": 0.721318319999682,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 72.16757800006235
+    },
+    {
+     "transferInMs": 0.04456700003174774,
+     "trainMs": 76.78051200002756,
+     "msPerEpoch": 0.7678051200002756,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 76.8250790000593
+    },
+    {
+     "transferInMs": 0.10445400005210104,
+     "trainMs": 88.5789129999921,
+     "msPerEpoch": 0.885789129999921,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 88.6833670000442
+    },
+    {
+     "transferInMs": 0.04338099995493394,
+     "trainMs": 82.95191600007001,
+     "msPerEpoch": 0.8295191600007001,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 82.99529700002495
+    },
+    {
+     "transferInMs": 0.056084999982886075,
+     "trainMs": 78.67946399994707,
+     "msPerEpoch": 0.7867946399994707,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 78.73554899992996
+    }
+   ],
+   "median": {
+    "transferInMs": 0.043432999973447295,
+    "trainMs": 77.45940900002779,
+    "msPerEpoch": 0.7745940900002779,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 77.50233100000514
+   },
+   "mse": 0.2471661253124869,
+   "r2": 0.7778226797133586,
+   "thetaHead": [
+    -0.7252023220062256,
+    -0.5811830163002014,
+    1.0022629499435425
+   ],
+   "thetaNorm": 1.3668296337127686
+  },
+  {
+   "platform": "python-numpy",
+   "dataset": "synthetic",
+   "n": 100000,
+   "d": 2,
+   "p": 3,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.0021200000901444582,
+     "trainMs": 16.171248999967247,
+     "msPerEpoch": 0.16171248999967247,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 16.17336900005739
+    },
+    {
+     "transferInMs": 0.005805000000691507,
+     "trainMs": 15.894883999976628,
+     "msPerEpoch": 0.15894883999976628,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 15.90068899997732
+    },
+    {
+     "transferInMs": 0.009691999935057538,
+     "trainMs": 16.310343999975885,
+     "msPerEpoch": 0.16310343999975885,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 16.320035999910942
+    },
+    {
+     "transferInMs": 0.010106000104315171,
+     "trainMs": 16.145230999995874,
+     "msPerEpoch": 0.16145230999995874,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 16.15533700010019
+    },
+    {
+     "transferInMs": 0.00874299996667105,
+     "trainMs": 15.405611000005592,
+     "msPerEpoch": 0.15405611000005592,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 15.414353999972263
+    },
+    {
+     "transferInMs": 0.007471999992958445,
+     "trainMs": 24.21514799993929,
+     "msPerEpoch": 0.2421514799993929,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 24.22261999993225
+    },
+    {
+     "transferInMs": 0.011164999932589126,
+     "trainMs": 24.47789500001818,
+     "msPerEpoch": 0.2447789500001818,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 24.48905999995077
+    },
+    {
+     "transferInMs": 0.010175000056733552,
+     "trainMs": 24.392500999965705,
+     "msPerEpoch": 0.24392500999965705,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 24.40267600002244
+    },
+    {
+     "transferInMs": 0.010094999993270903,
+     "trainMs": 24.490275999937694,
+     "msPerEpoch": 0.24490275999937694,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 24.500370999930965
+    },
+    {
+     "transferInMs": 0.010669000062080158,
+     "trainMs": 17.256686999985504,
+     "msPerEpoch": 0.17256686999985504,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 17.267356000047585
+    }
+   ],
+   "median": {
+    "transferInMs": 0.00989349996416422,
+    "trainMs": 16.783515499980695,
+    "msPerEpoch": 0.16783515499980695,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 16.793695999979263
+   },
+   "mse": 0.24716612510607577,
+   "r2": 0.7778226798989013,
+   "thetaHead": [
+    -0.7252023220062256,
+    -0.5811829566955566,
+    1.0022629499435425
+   ],
+   "thetaNorm": 1.366829514503479
+  },
+  {
+   "platform": "python-tensorflow",
+   "dataset": "synthetic",
+   "n": 100000,
+   "d": 5,
+   "p": 6,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 1.2606349999941813,
+     "trainMs": 118.6031309999862,
+     "msPerEpoch": 1.186031309999862,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 119.86376599998039
+    },
+    {
+     "transferInMs": 2.5626420000435246,
+     "trainMs": 96.27236799997263,
+     "msPerEpoch": 0.9627236799997263,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 98.83501000001615
+    },
+    {
+     "transferInMs": 1.8180819999997766,
+     "trainMs": 81.24385099995379,
+     "msPerEpoch": 0.8124385099995379,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 83.06193299995357
+    },
+    {
+     "transferInMs": 1.750667000010253,
+     "trainMs": 83.82801899995229,
+     "msPerEpoch": 0.8382801899995229,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 85.57868599996254
+    },
+    {
+     "transferInMs": 1.8483090000245284,
+     "trainMs": 82.44022700000642,
+     "msPerEpoch": 0.8244022700000642,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 84.28853600003094
+    },
+    {
+     "transferInMs": 1.9425240000146005,
+     "trainMs": 71.79380000002311,
+     "msPerEpoch": 0.7179380000002311,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 73.73632400003771
+    },
+    {
+     "transferInMs": 1.7055480000180978,
+     "trainMs": 73.7978680000424,
+     "msPerEpoch": 0.737978680000424,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 75.5034160000605
+    },
+    {
+     "transferInMs": 1.5603880000298886,
+     "trainMs": 75.79401999998936,
+     "msPerEpoch": 0.7579401999998936,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 77.35440800001925
+    },
+    {
+     "transferInMs": 1.7118069999924046,
+     "trainMs": 73.48590499998409,
+     "msPerEpoch": 0.7348590499998409,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 75.19771199997649
+    },
+    {
+     "transferInMs": 1.6013309999607372,
+     "trainMs": 79.19838800000889,
+     "msPerEpoch": 0.7919838800000889,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 80.79971899996963
+    }
+   ],
+   "median": {
+    "transferInMs": 1.7312370000013289,
+    "trainMs": 80.22111949998134,
+    "msPerEpoch": 0.8022111949998134,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 81.9308259999616
+   },
+   "mse": 0.2471587754113018,
+   "r2": 0.8818299856500453,
+   "thetaHead": [
+    -0.7233562469482422,
+    -0.5791332125663757,
+    -0.5184382796287537,
+    -0.19181609153747559,
+    0.816716194152832
+   ],
+   "thetaNorm": 1.6839780807495117
+  },
+  {
+   "platform": "python-torch",
+   "dataset": "synthetic",
+   "n": 100000,
+   "d": 5,
+   "p": 6,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.02841499997430219,
+     "trainMs": 100.29979099999764,
+     "msPerEpoch": 1.0029979099999764,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 100.32820599997194
+    },
+    {
+     "transferInMs": 0.04592000004777219,
+     "trainMs": 111.67657199996484,
+     "msPerEpoch": 1.1167657199996484,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 111.72249200001261
+    },
+    {
+     "transferInMs": 0.04060399999161746,
+     "trainMs": 113.1129460000011,
+     "msPerEpoch": 1.131129460000011,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 113.15354999999272
+    },
+    {
+     "transferInMs": 0.044606999949792225,
+     "trainMs": 112.75664699996923,
+     "msPerEpoch": 1.1275664699996923,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 112.80125399991903
+    },
+    {
+     "transferInMs": 0.039635999996789906,
+     "trainMs": 111.75513200009846,
+     "msPerEpoch": 1.1175513200009846,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 111.79476800009525
+    },
+    {
+     "transferInMs": 0.07541000002220244,
+     "trainMs": 108.14760300002035,
+     "msPerEpoch": 1.0814760300002035,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 108.22301300004256
+    },
+    {
+     "transferInMs": 0.04255800001828902,
+     "trainMs": 100.93826399997852,
+     "msPerEpoch": 1.0093826399997852,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 100.9808219999968
+    },
+    {
+     "transferInMs": 0.04246800006058038,
+     "trainMs": 94.87685799990686,
+     "msPerEpoch": 0.9487685799990686,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 94.91932599996744
+    },
+    {
+     "transferInMs": 0.04408899997088156,
+     "trainMs": 97.99443299993982,
+     "msPerEpoch": 0.9799443299993982,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 98.0385219999107
+    },
+    {
+     "transferInMs": 0.04592599998431979,
+     "trainMs": 95.17217400002664,
+     "msPerEpoch": 0.9517217400002664,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 95.21810000001096
+    }
+   ],
+   "median": {
+    "transferInMs": 0.04332349999458529,
+    "trainMs": 104.54293349999944,
+    "msPerEpoch": 1.0454293349999944,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 104.60191750001968
+   },
+   "mse": 0.24715877551568785,
+   "r2": 0.8818299856001369,
+   "thetaHead": [
+    -0.7233562469482422,
+    -0.5791332125663757,
+    -0.5184382796287537,
+    -0.19181609153747559,
+    0.816716194152832
+   ],
+   "thetaNorm": 1.6839780807495117
+  },
+  {
+   "platform": "python-numpy",
+   "dataset": "synthetic",
+   "n": 100000,
+   "d": 5,
+   "p": 6,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.0033249999660256435,
+     "trainMs": 43.75079500005086,
+     "msPerEpoch": 0.43750795000050857,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 43.75412000001688
+    },
+    {
+     "transferInMs": 0.008634999971945945,
+     "trainMs": 44.186294000041926,
+     "msPerEpoch": 0.44186294000041926,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 44.19492900001387
+    },
+    {
+     "transferInMs": 0.008750999995754682,
+     "trainMs": 43.60306099999889,
+     "msPerEpoch": 0.4360306099999889,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 43.61181199999464
+    },
+    {
+     "transferInMs": 0.007954000011523021,
+     "trainMs": 43.58258199999909,
+     "msPerEpoch": 0.4358258199999909,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 43.590536000010616
+    },
+    {
+     "transferInMs": 0.007834000030015886,
+     "trainMs": 43.85339999998905,
+     "msPerEpoch": 0.4385339999998905,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 43.86123400001907
+    },
+    {
+     "transferInMs": 0.008691999937582295,
+     "trainMs": 43.83277800002361,
+     "msPerEpoch": 0.4383277800002361,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 43.84146999996119
+    },
+    {
+     "transferInMs": 0.007513000014114368,
+     "trainMs": 43.86539699999048,
+     "msPerEpoch": 0.4386539699999048,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 43.872910000004595
+    },
+    {
+     "transferInMs": 0.008101999924292613,
+     "trainMs": 43.87862400005815,
+     "msPerEpoch": 0.43878624000058153,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 43.886725999982446
+    },
+    {
+     "transferInMs": 0.0067749999743682565,
+     "trainMs": 43.65865199997643,
+     "msPerEpoch": 0.4365865199997643,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 43.665426999950796
+    },
+    {
+     "transferInMs": 0.008356999956049549,
+     "trainMs": 43.78901899997345,
+     "msPerEpoch": 0.4378901899997345,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 43.7973759999295
+    }
+   ],
+   "median": {
+    "transferInMs": 0.008027999967907817,
+    "trainMs": 43.81089849999853,
+    "msPerEpoch": 0.4381089849999853,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 43.819422999945346
+   },
+   "mse": 0.2471587754113018,
+   "r2": 0.8818299856500453,
+   "thetaHead": [
+    -0.7233562469482422,
+    -0.5791332125663757,
+    -0.5184382796287537,
+    -0.19181609153747559,
+    0.816716194152832
+   ],
+   "thetaNorm": 1.6839780807495117
+  },
+  {
+   "platform": "python-tensorflow",
+   "dataset": "synthetic",
+   "n": 100000,
+   "d": 10,
+   "p": 11,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 1.7517179999231303,
+     "trainMs": 94.59413199999744,
+     "msPerEpoch": 0.9459413199999744,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 96.34584999992057
+    },
+    {
+     "transferInMs": 2.2213529999817183,
+     "trainMs": 85.12591700002758,
+     "msPerEpoch": 0.8512591700002758,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 87.3472700000093
+    },
+    {
+     "transferInMs": 2.2592920000761296,
+     "trainMs": 93.32285400000728,
+     "msPerEpoch": 0.9332285400000728,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 95.58214600008341
+    },
+    {
+     "transferInMs": 2.2655889999896317,
+     "trainMs": 107.35747799992623,
+     "msPerEpoch": 1.0735747799992623,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 109.62306699991586
+    },
+    {
+     "transferInMs": 2.561370999956125,
+     "trainMs": 100.66973599998619,
+     "msPerEpoch": 1.0066973599998619,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 103.23110699994231
+    },
+    {
+     "transferInMs": 2.883128000007673,
+     "trainMs": 99.23513100000037,
+     "msPerEpoch": 0.9923513100000037,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 102.11825900000804
+    },
+    {
+     "transferInMs": 2.700846000038837,
+     "trainMs": 105.05876900003841,
+     "msPerEpoch": 1.050587690000384,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 107.75961500007725
+    },
+    {
+     "transferInMs": 3.010730999903899,
+     "trainMs": 111.45310300003075,
+     "msPerEpoch": 1.1145310300003075,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 114.46383399993465
+    },
+    {
+     "transferInMs": 2.610060000051817,
+     "trainMs": 98.6699759999965,
+     "msPerEpoch": 0.986699759999965,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 101.28003600004831
+    },
+    {
+     "transferInMs": 2.5573899999926653,
+     "trainMs": 98.8889250000966,
+     "msPerEpoch": 0.9888892500009661,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 101.44631500008927
+    }
+   ],
+   "median": {
+    "transferInMs": 2.559380499974395,
+    "trainMs": 99.06202800004849,
+    "msPerEpoch": 0.9906202800004849,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 101.78228700004865
+   },
+   "mse": 0.247126845054995,
+   "r2": 0.9490749103430882,
+   "thetaHead": [
+    -0.7241646647453308,
+    -0.5821065306663513,
+    -0.5202357769012451,
+    -0.18776050209999084,
+    0.8138139247894287
+   ],
+   "thetaNorm": 2.376495122909546
+  },
+  {
+   "platform": "python-torch",
+   "dataset": "synthetic",
+   "n": 100000,
+   "d": 10,
+   "p": 11,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.07326599995849392,
+     "trainMs": 106.6658650000818,
+     "msPerEpoch": 1.066658650000818,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 106.73913100004029
+    },
+    {
+     "transferInMs": 0.0489649999053654,
+     "trainMs": 106.82111900007385,
+     "msPerEpoch": 1.0682111900007385,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 106.87008399997922
+    },
+    {
+     "transferInMs": 0.052813000024798384,
+     "trainMs": 120.65766000000622,
+     "msPerEpoch": 1.2065766000000622,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 120.71047300003102
+    },
+    {
+     "transferInMs": 0.05519000001186214,
+     "trainMs": 123.49466800003484,
+     "msPerEpoch": 1.2349466800003484,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 123.5498580000467
+    },
+    {
+     "transferInMs": 0.06313400001545233,
+     "trainMs": 122.8033109999842,
+     "msPerEpoch": 1.228033109999842,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 122.86644499999966
+    },
+    {
+     "transferInMs": 0.059353000096962205,
+     "trainMs": 124.27129899992906,
+     "msPerEpoch": 1.2427129899992906,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 124.33065200002602
+    },
+    {
+     "transferInMs": 0.05592100001194922,
+     "trainMs": 129.48916599998483,
+     "msPerEpoch": 1.2948916599998483,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 129.54508699999678
+    },
+    {
+     "transferInMs": 0.055798000062168285,
+     "trainMs": 128.5347449999108,
+     "msPerEpoch": 1.285347449999108,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 128.59054299997297
+    },
+    {
+     "transferInMs": 0.06003399994369829,
+     "trainMs": 133.73051100006705,
+     "msPerEpoch": 1.3373051100006705,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 133.79054500001075
+    },
+    {
+     "transferInMs": 0.06940599996596575,
+     "trainMs": 134.18586399996002,
+     "msPerEpoch": 1.3418586399996002,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 134.25526999992599
+    }
+   ],
+   "median": {
+    "transferInMs": 0.05763700005445571,
+    "trainMs": 123.88298349998195,
+    "msPerEpoch": 1.2388298349998195,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 123.94025500003636
+   },
+   "mse": 0.24712684534462817,
+   "r2": 0.949074910283404,
+   "thetaHead": [
+    -0.7241646647453308,
+    -0.5821065306663513,
+    -0.5202357769012451,
+    -0.18776050209999084,
+    0.8138139247894287
+   ],
+   "thetaNorm": 2.376495122909546
+  },
+  {
+   "platform": "python-numpy",
+   "dataset": "synthetic",
+   "n": 100000,
+   "d": 10,
+   "p": 11,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.007712999945397314,
+     "trainMs": 123.53355300001567,
+     "msPerEpoch": 1.2353355300001567,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 123.54126599996107
+    },
+    {
+     "transferInMs": 0.010986000006596441,
+     "trainMs": 124.19746800003395,
+     "msPerEpoch": 1.2419746800003395,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 124.20845400004055
+    },
+    {
+     "transferInMs": 0.012838999964515097,
+     "trainMs": 120.15505800002302,
+     "msPerEpoch": 1.2015505800002302,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 120.16789699998753
+    },
+    {
+     "transferInMs": 0.01254999995126127,
+     "trainMs": 107.25159200001144,
+     "msPerEpoch": 1.0725159200001144,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 107.2641419999627
+    },
+    {
+     "transferInMs": 0.00885500003278139,
+     "trainMs": 94.220408999945,
+     "msPerEpoch": 0.9422040899994499,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 94.22926399997777
+    },
+    {
+     "transferInMs": 0.010505999966881063,
+     "trainMs": 75.56115399995633,
+     "msPerEpoch": 0.7556115399995633,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 75.57165999992321
+    },
+    {
+     "transferInMs": 0.009628999919186754,
+     "trainMs": 75.59502000003704,
+     "msPerEpoch": 0.7559502000003704,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 75.60464899995623
+    },
+    {
+     "transferInMs": 0.009693000038168975,
+     "trainMs": 75.51724499990087,
+     "msPerEpoch": 0.7551724499990087,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 75.52693799993904
+    },
+    {
+     "transferInMs": 0.009036000051310111,
+     "trainMs": 68.37342099993293,
+     "msPerEpoch": 0.6837342099993293,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 68.38245699998424
+    },
+    {
+     "transferInMs": 0.008598000022175256,
+     "trainMs": 68.55289600002834,
+     "msPerEpoch": 0.6855289600002834,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 68.56149400005052
+    }
+   ],
+   "median": {
+    "transferInMs": 0.009660999978677864,
+    "trainMs": 84.90771449999102,
+    "msPerEpoch": 0.8490771449999102,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 84.916956499967
+   },
+   "mse": 0.2471268449458171,
+   "r2": 0.9490749103655863,
+   "thetaHead": [
+    -0.7241646647453308,
+    -0.5821065306663513,
+    -0.5202357769012451,
+    -0.18776050209999084,
+    0.8138139247894287
+   ],
+   "thetaNorm": 2.376495122909546
+  },
+  {
+   "platform": "python-tensorflow",
+   "dataset": "synthetic",
+   "n": 100000,
+   "d": 20,
+   "p": 21,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 2.675082999985534,
+     "trainMs": 123.51114799992047,
+     "msPerEpoch": 1.2351114799992047,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 126.186230999906
+    },
+    {
+     "transferInMs": 3.464385000029324,
+     "trainMs": 96.06956100003572,
+     "msPerEpoch": 0.9606956100003572,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 99.53394600006504
+    },
+    {
+     "transferInMs": 3.4170659999972486,
+     "trainMs": 92.48005300003115,
+     "msPerEpoch": 0.9248005300003115,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 95.8971190000284
+    },
+    {
+     "transferInMs": 3.370155000084196,
+     "trainMs": 92.70829199999753,
+     "msPerEpoch": 0.9270829199999753,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 96.07844700008172
+    },
+    {
+     "transferInMs": 3.3550499999819294,
+     "trainMs": 120.01350499997443,
+     "msPerEpoch": 1.2001350499997443,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 123.36855499995636
+    },
+    {
+     "transferInMs": 3.3153399999719113,
+     "trainMs": 128.47935100000996,
+     "msPerEpoch": 1.2847935100000996,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 131.79469099998187
+    },
+    {
+     "transferInMs": 3.368993999970371,
+     "trainMs": 151.00489499991454,
+     "msPerEpoch": 1.5100489499991454,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 154.3738889998849
+    },
+    {
+     "transferInMs": 5.247037999993154,
+     "trainMs": 143.8486179999927,
+     "msPerEpoch": 1.4384861799999271,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 149.09565599998587
+    },
+    {
+     "transferInMs": 5.308657999989919,
+     "trainMs": 149.44829399996706,
+     "msPerEpoch": 1.4944829399996706,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 154.75695199995698
+    },
+    {
+     "transferInMs": 5.29831500000455,
+     "trainMs": 151.25929099997393,
+     "msPerEpoch": 1.5125929099997393,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 156.55760599997848
+    }
+   ],
+   "median": {
+    "transferInMs": 3.3936105000407224,
+    "trainMs": 125.99524949996521,
+    "msPerEpoch": 1.2599524949996521,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 128.99046099994393
+   },
+   "mse": 0.24713617337714242,
+   "r2": 0.9676019995366709,
+   "thetaHead": [
+    -0.7228295207023621,
+    -0.581602156162262,
+    -0.5193816423416138,
+    -0.1917605996131897,
+    0.8173294067382812
+   ],
+   "thetaNorm": 2.89150333404541
+  },
+  {
+   "platform": "python-torch",
+   "dataset": "synthetic",
+   "n": 100000,
+   "d": 20,
+   "p": 21,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.039626999978281674,
+     "trainMs": 199.28741199998967,
+     "msPerEpoch": 1.9928741199998967,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 199.32703899996795
+    },
+    {
+     "transferInMs": 0.0565130000040881,
+     "trainMs": 304.4994519999591,
+     "msPerEpoch": 3.044994519999591,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 304.5559649999632
+    },
+    {
+     "transferInMs": 0.07655800004613411,
+     "trainMs": 421.14525499994215,
+     "msPerEpoch": 4.2114525499994215,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 421.2218129999883
+    },
+    {
+     "transferInMs": 0.04728399994746724,
+     "trainMs": 997.7732800000467,
+     "msPerEpoch": 9.977732800000467,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 997.8205639999942
+    },
+    {
+     "transferInMs": 0.08057599995936471,
+     "trainMs": 164.57593200004794,
+     "msPerEpoch": 1.6457593200004794,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 164.6565080000073
+    },
+    {
+     "transferInMs": 0.056574000041109684,
+     "trainMs": 138.47519199998715,
+     "msPerEpoch": 1.3847519199998715,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 138.53176600002826
+    },
+    {
+     "transferInMs": 0.058124000020143285,
+     "trainMs": 138.75580399997034,
+     "msPerEpoch": 1.3875580399997034,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 138.81392799999048
+    },
+    {
+     "transferInMs": 0.05319599995345925,
+     "trainMs": 133.86529900003552,
+     "msPerEpoch": 1.3386529900003552,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 133.91849499998898
+    },
+    {
+     "transferInMs": 0.056219000043711276,
+     "trainMs": 131.02029300000595,
+     "msPerEpoch": 1.3102029300000595,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 131.07651200004966
+    },
+    {
+     "transferInMs": 0.06349199998112454,
+     "trainMs": 131.5659089999599,
+     "msPerEpoch": 1.315659089999599,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 131.62940099994103
+    }
+   ],
+   "median": {
+    "transferInMs": 0.05654350002259889,
+    "trainMs": 151.66586800000914,
+    "msPerEpoch": 1.5166586800000914,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 151.7352179999989
+   },
+   "mse": 0.2471361739487746,
+   "r2": 0.9676019994617335,
+   "thetaHead": [
+    -0.7228295207023621,
+    -0.581602156162262,
+    -0.5193816423416138,
+    -0.1917605996131897,
+    0.8173294067382812
+   ],
+   "thetaNorm": 2.89150333404541
+  },
+  {
+   "platform": "python-numpy",
+   "dataset": "synthetic",
+   "n": 100000,
+   "d": 20,
+   "p": 21,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.006449000011343742,
+     "trainMs": 183.20546200004628,
+     "msPerEpoch": 1.8320546200004628,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 183.21191100005763
+    },
+    {
+     "transferInMs": 0.012405999996190076,
+     "trainMs": 185.11665500000163,
+     "msPerEpoch": 1.8511665500000163,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 185.12906099999782
+    },
+    {
+     "transferInMs": 0.011588000006668153,
+     "trainMs": 190.13844599999175,
+     "msPerEpoch": 1.9013844599999175,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 190.1500339999984
+    },
+    {
+     "transferInMs": 0.010355999961575435,
+     "trainMs": 149.24753299999338,
+     "msPerEpoch": 1.4924753299999338,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 149.25788899995496
+    },
+    {
+     "transferInMs": 0.009093000016946462,
+     "trainMs": 100.97565299997768,
+     "msPerEpoch": 1.0097565299997768,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 100.98474599999463
+    },
+    {
+     "transferInMs": 0.008077000074990792,
+     "trainMs": 101.23307799995018,
+     "msPerEpoch": 1.0123307799995018,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 101.24115500002517
+    },
+    {
+     "transferInMs": 0.01079300000128569,
+     "trainMs": 101.65160899998682,
+     "msPerEpoch": 1.0165160899998682,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 101.6624019999881
+    },
+    {
+     "transferInMs": 0.00973599992448726,
+     "trainMs": 100.92682800006969,
+     "msPerEpoch": 1.009268280000697,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 100.93656399999418
+    },
+    {
+     "transferInMs": 0.009280999961447378,
+     "trainMs": 101.07859799995822,
+     "msPerEpoch": 1.0107859799995822,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 101.08787899991967
+    },
+    {
+     "transferInMs": 0.009193999972012534,
+     "trainMs": 101.46404100009931,
+     "msPerEpoch": 1.0146404100009931,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 101.47323500007133
+    }
+   ],
+   "median": {
+    "transferInMs": 0.009508499942967319,
+    "trainMs": 101.55782500004307,
+    "msPerEpoch": 1.0155782500004307,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 101.56781850002972
+   },
+   "mse": 0.24713617509993133,
+   "r2": 0.9676019993108241,
+   "thetaHead": [
+    -0.7228295207023621,
+    -0.581602156162262,
+    -0.5193816423416138,
+    -0.1917605996131897,
+    0.8173294067382812
+   ],
+   "thetaNorm": 2.89150333404541
+  },
+  {
+   "platform": "python-tensorflow",
+   "dataset": "synthetic",
+   "n": 100000,
+   "d": 50,
+   "p": 51,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 6.008737999991354,
+     "trainMs": 141.26766500010035,
+     "msPerEpoch": 1.4126766500010035,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 147.2764030000917
+    },
+    {
+     "transferInMs": 7.422392999956173,
+     "trainMs": 136.25721900007193,
+     "msPerEpoch": 1.3625721900007193,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 143.6796120000281
+    },
+    {
+     "transferInMs": 6.98377799994887,
+     "trainMs": 155.74500399998215,
+     "msPerEpoch": 1.5574500399998215,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 162.72878199993102
+    },
+    {
+     "transferInMs": 7.847254000012072,
+     "trainMs": 129.08359599998676,
+     "msPerEpoch": 1.2908359599998676,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 136.93084999999883
+    },
+    {
+     "transferInMs": 7.043376999945394,
+     "trainMs": 140.5238360000567,
+     "msPerEpoch": 1.405238360000567,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 147.56721300000208
+    },
+    {
+     "transferInMs": 7.354684999995698,
+     "trainMs": 140.4761009999902,
+     "msPerEpoch": 1.404761009999902,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 147.8307859999859
+    },
+    {
+     "transferInMs": 7.68893700001172,
+     "trainMs": 168.46237599997949,
+     "msPerEpoch": 1.6846237599997949,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 176.1513129999912
+    },
+    {
+     "transferInMs": 7.592587999965872,
+     "trainMs": 174.29308800001309,
+     "msPerEpoch": 1.7429308800001309,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 181.88567599997896
+    },
+    {
+     "transferInMs": 7.117233000030865,
+     "trainMs": 158.72198500005652,
+     "msPerEpoch": 1.5872198500005652,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 165.83921800008739
+    },
+    {
+     "transferInMs": 7.387673000039285,
+     "trainMs": 149.5143490000146,
+     "msPerEpoch": 1.495143490000146,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 156.90202200005388
+    }
+   ],
+   "median": {
+    "transferInMs": 7.3711790000174915,
+    "trainMs": 145.39100700005747,
+    "msPerEpoch": 1.4539100700005747,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 152.36640400001988
+   },
+   "mse": 0.24708018788547823,
+   "r2": 0.9870078386662078,
+   "thetaHead": [
+    -0.724685549736023,
+    -0.5811282992362976,
+    -0.5168744325637817,
+    -0.18626700341701508,
+    0.816490650177002
+   ],
+   "thetaNorm": 4.4349799156188965
+  },
+  {
+   "platform": "python-torch",
+   "dataset": "synthetic",
+   "n": 100000,
+   "d": 50,
+   "p": 51,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.0365390000069965,
+     "trainMs": 134.90327500005606,
+     "msPerEpoch": 1.3490327500005606,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 134.93981400006305
+    },
+    {
+     "transferInMs": 0.05368699999053206,
+     "trainMs": 146.8063820000225,
+     "msPerEpoch": 1.468063820000225,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 146.86006900001303
+    },
+    {
+     "transferInMs": 0.05142999998497544,
+     "trainMs": 136.50523800004066,
+     "msPerEpoch": 1.3650523800004066,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 136.55666800002564
+    },
+    {
+     "transferInMs": 0.0427659999786556,
+     "trainMs": 139.5920569999589,
+     "msPerEpoch": 1.3959205699995891,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 139.63482299993757
+    },
+    {
+     "transferInMs": 0.04870500004017231,
+     "trainMs": 138.34663900001942,
+     "msPerEpoch": 1.3834663900001942,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 138.3953440000596
+    },
+    {
+     "transferInMs": 0.043649999952322105,
+     "trainMs": 127.35182000005807,
+     "msPerEpoch": 1.2735182000005807,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 127.39547000001039
+    },
+    {
+     "transferInMs": 0.0427639999998064,
+     "trainMs": 128.33130399997117,
+     "msPerEpoch": 1.2833130399997117,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 128.37406799997098
+    },
+    {
+     "transferInMs": 0.04169599992565054,
+     "trainMs": 128.8675810000086,
+     "msPerEpoch": 1.2886758100000861,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 128.90927699993426
+    },
+    {
+     "transferInMs": 0.04989199999272387,
+     "trainMs": 129.6173410000847,
+     "msPerEpoch": 1.296173410000847,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 129.66723300007743
+    },
+    {
+     "transferInMs": 0.042028000052596326,
+     "trainMs": 146.42381999999543,
+     "msPerEpoch": 1.4642381999999543,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 146.46584800004803
+    }
+   ],
+   "median": {
+    "transferInMs": 0.04320799996548885,
+    "trainMs": 135.70425650004836,
+    "msPerEpoch": 1.3570425650004836,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 135.74824100004435
+   },
+   "mse": 0.24708018829190886,
+   "r2": 0.9870078386448364,
+   "thetaHead": [
+    -0.724685549736023,
+    -0.5811282992362976,
+    -0.5168744325637817,
+    -0.18626700341701508,
+    0.816490650177002
+   ],
+   "thetaNorm": 4.4349799156188965
+  },
+  {
+   "platform": "python-numpy",
+   "dataset": "synthetic",
+   "n": 100000,
+   "d": 50,
+   "p": 51,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.005523000027096714,
+     "trainMs": 225.1004729999977,
+     "msPerEpoch": 2.251004729999977,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 225.1059960000248
+    },
+    {
+     "transferInMs": 0.011586000027818955,
+     "trainMs": 217.3532819999764,
+     "msPerEpoch": 2.173532819999764,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 217.3648680000042
+    },
+    {
+     "transferInMs": 0.00862700005654915,
+     "trainMs": 217.33712800005378,
+     "msPerEpoch": 2.173371280000538,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 217.34575500011033
+    },
+    {
+     "transferInMs": 0.00974300007783313,
+     "trainMs": 217.91098500000317,
+     "msPerEpoch": 2.1791098500000317,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 217.920728000081
+    },
+    {
+     "transferInMs": 0.010044999953606748,
+     "trainMs": 218.23235400006524,
+     "msPerEpoch": 2.1823235400006524,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 218.24239900001885
+    },
+    {
+     "transferInMs": 0.009048000038092141,
+     "trainMs": 217.75393099994744,
+     "msPerEpoch": 2.1775393099994744,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 217.76297899998553
+    },
+    {
+     "transferInMs": 0.010426000017105252,
+     "trainMs": 217.89690899993275,
+     "msPerEpoch": 2.1789690899993275,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 217.90733499994985
+    },
+    {
+     "transferInMs": 0.01058899999861751,
+     "trainMs": 218.73676200004866,
+     "msPerEpoch": 2.1873676200004866,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 218.74735100004727
+    },
+    {
+     "transferInMs": 0.0103710000303181,
+     "trainMs": 216.90545900003144,
+     "msPerEpoch": 2.1690545900003144,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 216.91583000006176
+    },
+    {
+     "transferInMs": 0.009475999945607327,
+     "trainMs": 216.95348399998693,
+     "msPerEpoch": 2.1695348399998693,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 216.96295999993254
+    }
+   ],
+   "median": {
+    "transferInMs": 0.00989400001571994,
+    "trainMs": 217.8254199999401,
+    "msPerEpoch": 2.178254199999401,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 217.8351569999677
+   },
+   "mse": 0.24708018859520803,
+   "r2": 0.9870078386288882,
+   "thetaHead": [
+    -0.724685549736023,
+    -0.5811282992362976,
+    -0.5168744325637817,
+    -0.18626700341701508,
+    0.816490650177002
+   ],
+   "thetaNorm": 4.4349799156188965
+  },
+  {
+   "platform": "python-tensorflow",
+   "dataset": "synthetic",
+   "n": 100000,
+   "d": 100,
+   "p": 101,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 12.198568000030718,
+     "trainMs": 297.71671100002095,
+     "msPerEpoch": 2.9771671100002095,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 309.91527900005167
+    },
+    {
+     "transferInMs": 26.03349099990737,
+     "trainMs": 238.86814100001175,
+     "msPerEpoch": 2.3886814100001175,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 264.9016319999191
+    },
+    {
+     "transferInMs": 13.639369999964401,
+     "trainMs": 245.83755499998006,
+     "msPerEpoch": 2.4583755499998006,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 259.47692499994446
+    },
+    {
+     "transferInMs": 13.882652999996026,
+     "trainMs": 248.32581999999093,
+     "msPerEpoch": 2.4832581999999093,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 262.20847299998695
+    },
+    {
+     "transferInMs": 14.807530999974006,
+     "trainMs": 232.02895599990825,
+     "msPerEpoch": 2.3202895599990825,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 246.83648699988225
+    },
+    {
+     "transferInMs": 13.288777000070695,
+     "trainMs": 290.77554100001635,
+     "msPerEpoch": 2.9077554100001635,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 304.06431800008704
+    },
+    {
+     "transferInMs": 18.84466700005305,
+     "trainMs": 367.0867900000303,
+     "msPerEpoch": 3.670867900000303,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 385.93145700008336
+    },
+    {
+     "transferInMs": 19.542816000011953,
+     "trainMs": 419.35777300000154,
+     "msPerEpoch": 4.193577730000015,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 438.9005890000135
+    },
+    {
+     "transferInMs": 17.995613000039157,
+     "trainMs": 334.03110999995533,
+     "msPerEpoch": 3.3403110999995533,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 352.0267229999945
+    },
+    {
+     "transferInMs": 19.144265000022642,
+     "trainMs": 359.12570200002847,
+     "msPerEpoch": 3.5912570200002847,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 378.2699670000511
+    }
+   ],
+   "median": {
+    "transferInMs": 16.40157200000658,
+    "trainMs": 294.24612600001865,
+    "msPerEpoch": 2.9424612600001865,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 306.98979850006936
+   },
+   "mse": 0.24688656938200493,
+   "r2": 0.9935522106067401,
+   "thetaHead": [
+    -0.7242464423179626,
+    -0.5790113806724548,
+    -0.5166986584663391,
+    -0.1921720951795578,
+    0.8172252774238586
+   ],
+   "thetaNorm": 6.230953216552734
+  },
+  {
+   "platform": "python-torch",
+   "dataset": "synthetic",
+   "n": 100000,
+   "d": 100,
+   "p": 101,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.05409499999586842,
+     "trainMs": 286.95252600005006,
+     "msPerEpoch": 2.8695252600005006,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 287.0066210000459
+    },
+    {
+     "transferInMs": 0.06145700001525256,
+     "trainMs": 291.68953600003533,
+     "msPerEpoch": 2.9168953600003533,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 291.7509930000506
+    },
+    {
+     "transferInMs": 0.09348200001113582,
+     "trainMs": 286.52344699992227,
+     "msPerEpoch": 2.8652344699992227,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 286.6169289999334
+    },
+    {
+     "transferInMs": 0.05891900002552575,
+     "trainMs": 320.57536100001016,
+     "msPerEpoch": 3.2057536100001016,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 320.6342800000357
+    },
+    {
+     "transferInMs": 0.058113000022785855,
+     "trainMs": 289.20513800005665,
+     "msPerEpoch": 2.8920513800005665,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 289.26325100007944
+    },
+    {
+     "transferInMs": 0.04870600002959691,
+     "trainMs": 286.87331200001154,
+     "msPerEpoch": 2.8687331200001154,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 286.92201800004113
+    },
+    {
+     "transferInMs": 0.05545400006212731,
+     "trainMs": 227.76179400000274,
+     "msPerEpoch": 2.2776179400000274,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 227.81724800006486
+    },
+    {
+     "transferInMs": 0.04986600004031061,
+     "trainMs": 220.77775399998245,
+     "msPerEpoch": 2.2077775399998245,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 220.82762000002276
+    },
+    {
+     "transferInMs": 0.04131700006837491,
+     "trainMs": 231.3880890000064,
+     "msPerEpoch": 2.313880890000064,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 231.42940600007478
+    },
+    {
+     "transferInMs": 0.0395260000232156,
+     "trainMs": 218.70306300002085,
+     "msPerEpoch": 2.1870306300002085,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 218.74258900004406
+    }
+   ],
+   "median": {
+    "transferInMs": 0.05477450002899786,
+    "trainMs": 286.6983794999669,
+    "msPerEpoch": 2.866983794999669,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 286.76947349998727
+   },
+   "mse": 0.2468865676027297,
+   "r2": 0.9935522106532084,
+   "thetaHead": [
+    -0.7242464423179626,
+    -0.5790113806724548,
+    -0.5166986584663391,
+    -0.1921720951795578,
+    0.8172252774238586
+   ],
+   "thetaNorm": 6.230953216552734
+  },
+  {
+   "platform": "python-numpy",
+   "dataset": "synthetic",
+   "n": 100000,
+   "d": 100,
+   "p": 101,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.005951000048298738,
+     "trainMs": 338.5151509999105,
+     "msPerEpoch": 3.3851515099991047,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 338.5211019999588
+    },
+    {
+     "transferInMs": 0.00939100004870852,
+     "trainMs": 389.3885689999479,
+     "msPerEpoch": 3.893885689999479,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 389.3979599999966
+    },
+    {
+     "transferInMs": 0.009773999977369385,
+     "trainMs": 346.8925790000412,
+     "msPerEpoch": 3.4689257900004122,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 346.9023530000186
+    },
+    {
+     "transferInMs": 0.008655999977236206,
+     "trainMs": 343.1077019999975,
+     "msPerEpoch": 3.431077019999975,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 343.11635799997475
+    },
+    {
+     "transferInMs": 0.009602999966773496,
+     "trainMs": 343.41164000011304,
+     "msPerEpoch": 3.4341164000011304,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 343.4212430000798
+    },
+    {
+     "transferInMs": 0.010330999998586776,
+     "trainMs": 345.05905700007133,
+     "msPerEpoch": 3.4505905700007133,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 345.0693880000699
+    },
+    {
+     "transferInMs": 0.009354999974675593,
+     "trainMs": 346.4381470000717,
+     "msPerEpoch": 3.464381470000717,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 346.44750200004637
+    },
+    {
+     "transferInMs": 0.008675999993101868,
+     "trainMs": 342.6008409999213,
+     "msPerEpoch": 3.4260084099992127,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 342.6095169999144
+    },
+    {
+     "transferInMs": 0.009668999950918078,
+     "trainMs": 342.2656210000241,
+     "msPerEpoch": 3.422656210000241,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 342.27528999997503
+    },
+    {
+     "transferInMs": 0.008353999987775751,
+     "trainMs": 341.15933500004303,
+     "msPerEpoch": 3.4115933500004303,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 341.1676890000308
+    }
+   ],
+   "median": {
+    "transferInMs": 0.009373000011692056,
+    "trainMs": 343.2596710000553,
+    "msPerEpoch": 3.4325967100005528,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 343.2688005000273
+   },
+   "mse": 0.2468865687016808,
+   "r2": 0.9935522106245077,
+   "thetaHead": [
+    -0.7242464423179626,
+    -0.5790113806724548,
+    -0.5166986584663391,
+    -0.1921720951795578,
+    0.8172252774238586
+   ],
+   "thetaNorm": 6.230953216552734
+  },
+  {
+   "platform": "python-tensorflow",
+   "dataset": "synthetic",
+   "n": 1000000,
+   "d": 2,
+   "p": 3,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 5.086446999939653,
+     "trainMs": 346.4809269999023,
+     "msPerEpoch": 3.464809269999023,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 351.56737399984195
+    },
+    {
+     "transferInMs": 5.904622000002746,
+     "trainMs": 342.275440000094,
+     "msPerEpoch": 3.4227544000009402,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 348.18006200009677
+    },
+    {
+     "transferInMs": 6.029170000033446,
+     "trainMs": 361.4354620000313,
+     "msPerEpoch": 3.614354620000313,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 367.46463200006474
+    },
+    {
+     "transferInMs": 5.759430000011889,
+     "trainMs": 329.0201160000379,
+     "msPerEpoch": 3.290201160000379,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 334.7795460000498
+    },
+    {
+     "transferInMs": 6.192555999973592,
+     "trainMs": 332.12855299996136,
+     "msPerEpoch": 3.3212855299996136,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 338.32110899993495
+    }
+   ],
+   "median": {
+    "transferInMs": 5.904622000002746,
+    "trainMs": 342.275440000094,
+    "msPerEpoch": 3.4227544000009402,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 348.18006200009677
+   },
+   "mse": 0.24937447152194986,
+   "r2": 0.7753779102307087,
+   "thetaHead": [
+    -0.7246997952461243,
+    -0.5810337066650391,
+    1.0006877183914185
+   ],
+   "thetaNorm": 1.3653446435928345
+  },
+  {
+   "platform": "python-torch",
+   "dataset": "synthetic",
+   "n": 1000000,
+   "d": 2,
+   "p": 3,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.05309499999839318,
+     "trainMs": 787.6086700000542,
+     "msPerEpoch": 7.876086700000542,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 787.6617650000526
+    },
+    {
+     "transferInMs": 0.046303000090119895,
+     "trainMs": 1039.76679099992,
+     "msPerEpoch": 10.3976679099992,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1039.81309400001
+    },
+    {
+     "transferInMs": 0.05439900007786491,
+     "trainMs": 978.6894119999943,
+     "msPerEpoch": 9.786894119999943,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 978.7438110000721
+    },
+    {
+     "transferInMs": 0.12779099995441356,
+     "trainMs": 968.1829529999959,
+     "msPerEpoch": 9.681829529999959,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 968.3107439999503
+    },
+    {
+     "transferInMs": 0.062479999996867264,
+     "trainMs": 1013.1191869999157,
+     "msPerEpoch": 10.131191869999157,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1013.1816669999125
+    }
+   ],
+   "median": {
+    "transferInMs": 0.05439900007786491,
+    "trainMs": 978.6894119999943,
+    "msPerEpoch": 9.786894119999943,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 978.7438110000721
+   },
+   "mse": 0.2493744715962888,
+   "r2": 0.7753779101637484,
+   "thetaHead": [
+    -0.7246997952461243,
+    -0.5810337066650391,
+    1.0006877183914185
+   ],
+   "thetaNorm": 1.3653446435928345
+  },
+  {
+   "platform": "python-numpy",
+   "dataset": "synthetic",
+   "n": 1000000,
+   "d": 2,
+   "p": 3,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.00612199994520779,
+     "trainMs": 235.1717590000817,
+     "msPerEpoch": 2.351717590000817,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 235.1778810000269
+    },
+    {
+     "transferInMs": 0.009771999998520187,
+     "trainMs": 247.776918999989,
+     "msPerEpoch": 2.47776918999989,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 247.7866909999875
+    },
+    {
+     "transferInMs": 0.011055999948439421,
+     "trainMs": 253.6549380000679,
+     "msPerEpoch": 2.536549380000679,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 253.66599400001633
+    },
+    {
+     "transferInMs": 0.0102359999800683,
+     "trainMs": 240.2395950000482,
+     "msPerEpoch": 2.402395950000482,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 240.24983100002828
+    },
+    {
+     "transferInMs": 0.011397000093893439,
+     "trainMs": 237.63254899995445,
+     "msPerEpoch": 2.3763254899995445,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 237.64394600004835
+    }
+   ],
+   "median": {
+    "transferInMs": 0.0102359999800683,
+    "trainMs": 240.2395950000482,
+    "msPerEpoch": 2.402395950000482,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 240.24983100002828
+   },
+   "mse": 0.24937447152194986,
+   "r2": 0.7753779102307087,
+   "thetaHead": [
+    -0.7246997952461243,
+    -0.5810337066650391,
+    1.0006877183914185
+   ],
+   "thetaNorm": 1.3653446435928345
+  },
+  {
+   "platform": "python-tensorflow",
+   "dataset": "synthetic",
+   "n": 1000000,
+   "d": 5,
+   "p": 6,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 11.075160000018514,
+     "trainMs": 389.4906539999283,
+     "msPerEpoch": 3.8949065399992833,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 400.56581399994684
+    },
+    {
+     "transferInMs": 11.90633400005936,
+     "trainMs": 384.30663099995854,
+     "msPerEpoch": 3.8430663099995854,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 396.2129650000179
+    },
+    {
+     "transferInMs": 11.307052000006479,
+     "trainMs": 357.1364399999766,
+     "msPerEpoch": 3.5713643999997657,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 368.44349199998305
+    },
+    {
+     "transferInMs": 11.423033000028227,
+     "trainMs": 354.57318700002816,
+     "msPerEpoch": 3.5457318700002816,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 365.9962200000564
+    },
+    {
+     "transferInMs": 11.550912999950924,
+     "trainMs": 349.22922999999173,
+     "msPerEpoch": 3.4922922999999173,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 360.78014299994265
+    }
+   ],
+   "median": {
+    "transferInMs": 11.423033000028227,
+    "trainMs": 357.1364399999766,
+    "msPerEpoch": 3.5713643999997657,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 368.44349199998305
+   },
+   "mse": 0.24937443234324688,
+   "r2": 0.8801181503496478,
+   "thetaHead": [
+    -0.7241034507751465,
+    -0.580706775188446,
+    -0.5181030631065369,
+    -0.19058673083782196,
+    0.8155535459518433
+   ],
+   "thetaNorm": 1.6830939054489136
+  },
+  {
+   "platform": "python-torch",
+   "dataset": "synthetic",
+   "n": 1000000,
+   "d": 5,
+   "p": 6,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.05049599997164478,
+     "trainMs": 1043.880931999979,
+     "msPerEpoch": 10.438809319999791,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1043.9314279999508
+    },
+    {
+     "transferInMs": 0.05420600007255416,
+     "trainMs": 1129.0354729999308,
+     "msPerEpoch": 11.290354729999308,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1129.0896790000033
+    },
+    {
+     "transferInMs": 0.0496500000508604,
+     "trainMs": 1009.4522569999071,
+     "msPerEpoch": 10.094522569999071,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1009.501906999958
+    },
+    {
+     "transferInMs": 0.04167099996266188,
+     "trainMs": 925.8894380000129,
+     "msPerEpoch": 9.258894380000129,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 925.9311089999755
+    },
+    {
+     "transferInMs": 0.04361799994967441,
+     "trainMs": 1022.9400620000888,
+     "msPerEpoch": 10.229400620000888,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1022.9836800000385
+    }
+   ],
+   "median": {
+    "transferInMs": 0.0496500000508604,
+    "trainMs": 1022.9400620000888,
+    "msPerEpoch": 10.229400620000888,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 1022.9836800000385
+   },
+   "mse": 0.2493744322510187,
+   "r2": 0.8801181503939848,
+   "thetaHead": [
+    -0.7241035103797913,
+    -0.580706775188446,
+    -0.5181030631065369,
+    -0.19058673083782196,
+    0.8155535459518433
+   ],
+   "thetaNorm": 1.6830939054489136
+  },
+  {
+   "platform": "python-numpy",
+   "dataset": "synthetic",
+   "n": 1000000,
+   "d": 5,
+   "p": 6,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.009680999937700108,
+     "trainMs": 523.6676060000036,
+     "msPerEpoch": 5.236676060000036,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 523.6772869999413
+    },
+    {
+     "transferInMs": 0.009930000032909447,
+     "trainMs": 564.6698009999227,
+     "msPerEpoch": 5.646698009999227,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 564.6797309999556
+    },
+    {
+     "transferInMs": 0.011325999935252185,
+     "trainMs": 550.8859620000521,
+     "msPerEpoch": 5.508859620000521,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 550.8972879999874
+    },
+    {
+     "transferInMs": 0.011074999974880484,
+     "trainMs": 791.5477479999709,
+     "msPerEpoch": 7.9154774799997085,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 791.5588229999457
+    },
+    {
+     "transferInMs": 0.013246999969851458,
+     "trainMs": 853.1578680000393,
+     "msPerEpoch": 8.531578680000393,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 853.1711150000092
+    }
+   ],
+   "median": {
+    "transferInMs": 0.011074999974880484,
+    "trainMs": 564.6698009999227,
+    "msPerEpoch": 5.646698009999227,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 564.6797309999556
+   },
+   "mse": 0.24937443234324688,
+   "r2": 0.8801181503496478,
+   "thetaHead": [
+    -0.7241034507751465,
+    -0.580706775188446,
+    -0.5181030631065369,
+    -0.19058673083782196,
+    0.8155535459518433
+   ],
+   "thetaNorm": 1.6830939054489136
+  },
+  {
+   "platform": "python-tensorflow",
+   "dataset": "synthetic",
+   "n": 1000000,
+   "d": 10,
+   "p": 11,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 22.217565999994804,
+     "trainMs": 690.7281090000197,
+     "msPerEpoch": 6.907281090000197,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 712.9456750000145
+    },
+    {
+     "transferInMs": 25.809827999978552,
+     "trainMs": 679.3024739999964,
+     "msPerEpoch": 6.793024739999964,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 705.112301999975
+    },
+    {
+     "transferInMs": 21.50540499997078,
+     "trainMs": 610.5338769999662,
+     "msPerEpoch": 6.105338769999662,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 632.039281999937
+    },
+    {
+     "transferInMs": 15.116774000034638,
+     "trainMs": 565.0234120000732,
+     "msPerEpoch": 5.650234120000732,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 580.1401860001079
+    },
+    {
+     "transferInMs": 14.97813900004985,
+     "trainMs": 574.6057019999853,
+     "msPerEpoch": 5.746057019999853,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 589.5838410000351
+    }
+   ],
+   "median": {
+    "transferInMs": 21.50540499997078,
+    "trainMs": 610.5338769999662,
+    "msPerEpoch": 6.105338769999662,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 632.039281999937
+   },
+   "mse": 0.24937335053854662,
+   "r2": 0.949040857341016,
+   "thetaHead": [
+    -0.7242035269737244,
+    -0.5813235640525818,
+    -0.5177384614944458,
+    -0.19010181725025177,
+    0.8147748708724976
+   ],
+   "thetaNorm": 2.377098798751831
+  },
+  {
+   "platform": "python-torch",
+   "dataset": "synthetic",
+   "n": 1000000,
+   "d": 10,
+   "p": 11,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.07658399999854737,
+     "trainMs": 1240.36025099997,
+     "msPerEpoch": 12.4036025099997,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1240.4368349999686
+    },
+    {
+     "transferInMs": 0.056403000030513795,
+     "trainMs": 1049.1636330000347,
+     "msPerEpoch": 10.491636330000347,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1049.2200360000652
+    },
+    {
+     "transferInMs": 0.04255900000771362,
+     "trainMs": 1070.0892810000369,
+     "msPerEpoch": 10.700892810000369,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1070.1318400000446
+    },
+    {
+     "transferInMs": 0.049575999923945346,
+     "trainMs": 1060.9697310000001,
+     "msPerEpoch": 10.609697310000001,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1061.019306999924
+    },
+    {
+     "transferInMs": 0.062228999922808725,
+     "trainMs": 1028.649181999981,
+     "msPerEpoch": 10.28649181999981,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1028.7114109999038
+    }
+   ],
+   "median": {
+    "transferInMs": 0.056403000030513795,
+    "trainMs": 1060.9697310000001,
+    "msPerEpoch": 10.609697310000001,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 1061.019306999924
+   },
+   "mse": 0.24937335065267674,
+   "r2": 0.9490408573176936,
+   "thetaHead": [
+    -0.7242035269737244,
+    -0.5813235640525818,
+    -0.5177384614944458,
+    -0.19010181725025177,
+    0.8147748708724976
+   ],
+   "thetaNorm": 2.377098798751831
+  },
+  {
+   "platform": "python-numpy",
+   "dataset": "synthetic",
+   "n": 1000000,
+   "d": 10,
+   "p": 11,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.00997300003291457,
+     "trainMs": 874.1704660000096,
+     "msPerEpoch": 8.741704660000096,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 874.1804390000425
+    },
+    {
+     "transferInMs": 0.013145000025360787,
+     "trainMs": 914.1006259999358,
+     "msPerEpoch": 9.141006259999358,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 914.1137709999612
+    },
+    {
+     "transferInMs": 0.009947000080501311,
+     "trainMs": 844.5629719999488,
+     "msPerEpoch": 8.445629719999488,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 844.5729190000293
+    },
+    {
+     "transferInMs": 0.013735000038650469,
+     "trainMs": 881.3333849999481,
+     "msPerEpoch": 8.81333384999948,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 881.3471199999867
+    },
+    {
+     "transferInMs": 0.012567999988277734,
+     "trainMs": 824.3385539999508,
+     "msPerEpoch": 8.243385539999508,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 824.3511219999391
+    }
+   ],
+   "median": {
+    "transferInMs": 0.012567999988277734,
+    "trainMs": 874.1704660000096,
+    "msPerEpoch": 8.741704660000096,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 874.1804390000425
+   },
+   "mse": 0.2493733505872796,
+   "r2": 0.9490408573310575,
+   "thetaHead": [
+    -0.7242035269737244,
+    -0.5813235640525818,
+    -0.5177384614944458,
+    -0.19010181725025177,
+    0.8147748708724976
+   ],
+   "thetaNorm": 2.377098798751831
+  },
+  {
+   "platform": "python-tensorflow",
+   "dataset": "synthetic",
+   "n": 1000000,
+   "d": 20,
+   "p": 21,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 37.07364299998517,
+     "trainMs": 971.7981599999348,
+     "msPerEpoch": 9.717981599999348,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1008.87180299992
+    },
+    {
+     "transferInMs": 76.01012800000717,
+     "trainMs": 936.6197939999665,
+     "msPerEpoch": 9.366197939999665,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1012.6299219999737
+    },
+    {
+     "transferInMs": 45.44441899997764,
+     "trainMs": 1044.6281779999254,
+     "msPerEpoch": 10.446281779999254,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1090.072596999903
+    },
+    {
+     "transferInMs": 51.167187000032754,
+     "trainMs": 1025.4779829999734,
+     "msPerEpoch": 10.254779829999734,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1076.6451700000061
+    },
+    {
+     "transferInMs": 49.33388199992805,
+     "trainMs": 1072.52513800006,
+     "msPerEpoch": 10.7252513800006,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1121.859019999988
+    }
+   ],
+   "median": {
+    "transferInMs": 49.33388199992805,
+    "trainMs": 1025.4779829999734,
+    "msPerEpoch": 10.254779829999734,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 1076.6451700000061
+   },
+   "mse": 0.24936972884533606,
+   "r2": 0.9672353140896741,
+   "thetaHead": [
+    -0.722942054271698,
+    -0.5809575319290161,
+    -0.5183621644973755,
+    -0.1903502196073532,
+    0.8157352209091187
+   ],
+   "thetaNorm": 2.891202211380005
+  },
+  {
+   "platform": "python-torch",
+   "dataset": "synthetic",
+   "n": 1000000,
+   "d": 20,
+   "p": 21,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.09796799997729977,
+     "trainMs": 1497.3557280000023,
+     "msPerEpoch": 14.973557280000023,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1497.4536959999796
+    },
+    {
+     "transferInMs": 0.0671320000265041,
+     "trainMs": 1500.238905999936,
+     "msPerEpoch": 15.00238905999936,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1500.3060379999624
+    },
+    {
+     "transferInMs": 0.060129000075903605,
+     "trainMs": 1396.469197999977,
+     "msPerEpoch": 13.96469197999977,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1396.529327000053
+    },
+    {
+     "transferInMs": 0.06828999994468177,
+     "trainMs": 1483.2298930000434,
+     "msPerEpoch": 14.832298930000434,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1483.298182999988
+    },
+    {
+     "transferInMs": 0.061111000036362384,
+     "trainMs": 1360.7451340000125,
+     "msPerEpoch": 13.607451340000125,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 1360.8062450000489
+    }
+   ],
+   "median": {
+    "transferInMs": 0.0671320000265041,
+    "trainMs": 1483.2298930000434,
+    "msPerEpoch": 14.832298930000434,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 1483.298182999988
+   },
+   "mse": 0.249369728604266,
+   "r2": 0.9672353141213483,
+   "thetaHead": [
+    -0.722942054271698,
+    -0.5809575319290161,
+    -0.5183621644973755,
+    -0.1903502196073532,
+    0.8157352209091187
+   ],
+   "thetaNorm": 2.891202211380005
+  },
+  {
+   "platform": "python-numpy",
+   "dataset": "synthetic",
+   "n": 1000000,
+   "d": 20,
+   "p": 21,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.009463999958825298,
+     "trainMs": 2041.3365260000091,
+     "msPerEpoch": 20.41336526000009,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2041.345989999968
+    },
+    {
+     "transferInMs": 0.013202999980421737,
+     "trainMs": 2055.012749999946,
+     "msPerEpoch": 20.550127499999462,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2055.0259529999266
+    },
+    {
+     "transferInMs": 0.008245999993050646,
+     "trainMs": 2186.92188,
+     "msPerEpoch": 21.8692188,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2186.930125999993
+    },
+    {
+     "transferInMs": 0.018695999983719958,
+     "trainMs": 2737.934824999911,
+     "msPerEpoch": 27.37934824999911,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2737.953520999895
+    },
+    {
+     "transferInMs": 0.017614000057619705,
+     "trainMs": 3425.749031999999,
+     "msPerEpoch": 34.25749031999999,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3425.7666460000564
+    }
+   ],
+   "median": {
+    "transferInMs": 0.013202999980421737,
+    "trainMs": 2186.92188,
+    "msPerEpoch": 21.8692188,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 2186.930125999993
+   },
+   "mse": 0.2493697287667438,
+   "r2": 0.9672353141000004,
+   "thetaHead": [
+    -0.722942054271698,
+    -0.5809575319290161,
+    -0.5183621644973755,
+    -0.1903502196073532,
+    0.8157352209091187
+   ],
+   "thetaNorm": 2.891202211380005
+  },
+  {
+   "platform": "python-tensorflow",
+   "dataset": "synthetic",
+   "n": 1000000,
+   "d": 50,
+   "p": 51,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 71.88516400003664,
+     "trainMs": 2280.470326999989,
+     "msPerEpoch": 22.80470326999989,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2352.3554910000257
+    },
+    {
+     "transferInMs": 140.94634100001713,
+     "trainMs": 3011.8803269999717,
+     "msPerEpoch": 30.118803269999717,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3152.826667999989
+    },
+    {
+     "transferInMs": 85.63548800009357,
+     "trainMs": 2731.61341499997,
+     "msPerEpoch": 27.316134149999698,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2817.2489030000634
+    },
+    {
+     "transferInMs": 92.0184290000634,
+     "trainMs": 2529.6820629999957,
+     "msPerEpoch": 25.296820629999957,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2621.700492000059
+    },
+    {
+     "transferInMs": 76.42549199999848,
+     "trainMs": 2331.1657560000185,
+     "msPerEpoch": 23.311657560000185,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2407.591248000017
+    }
+   ],
+   "median": {
+    "transferInMs": 85.63548800009357,
+    "trainMs": 2529.6820629999957,
+    "msPerEpoch": 25.296820629999957,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 2621.700492000059
+   },
+   "mse": 0.24936473960999264,
+   "r2": 0.9867815622229472,
+   "thetaHead": [
+    -0.7236560583114624,
+    -0.5810835957527161,
+    -0.517451822757721,
+    -0.1891373246908188,
+    0.8157615065574646
+   ],
+   "thetaNorm": 4.434372425079346
+  },
+  {
+   "platform": "python-torch",
+   "dataset": "synthetic",
+   "n": 1000000,
+   "d": 50,
+   "p": 51,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.06626600008985406,
+     "trainMs": 2628.0769069999224,
+     "msPerEpoch": 26.280769069999224,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2628.143173000012
+    },
+    {
+     "transferInMs": 0.05777600006240391,
+     "trainMs": 2417.7155600000333,
+     "msPerEpoch": 24.177155600000333,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2417.7733360000957
+    },
+    {
+     "transferInMs": 0.04752099994220771,
+     "trainMs": 2873.285888000055,
+     "msPerEpoch": 28.73285888000055,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2873.333408999997
+    },
+    {
+     "transferInMs": 0.07502400001158094,
+     "trainMs": 2793.911720999972,
+     "msPerEpoch": 27.939117209999722,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2793.986744999984
+    },
+    {
+     "transferInMs": 0.05747000000155822,
+     "trainMs": 2559.9030869999524,
+     "msPerEpoch": 25.599030869999524,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 2559.960556999954
+    }
+   ],
+   "median": {
+    "transferInMs": 0.05777600006240391,
+    "trainMs": 2628.0769069999224,
+    "msPerEpoch": 26.280769069999224,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 2628.143173000012
+   },
+   "mse": 0.2493647394373724,
+   "r2": 0.9867815622320975,
+   "thetaHead": [
+    -0.7236560583114624,
+    -0.5810835957527161,
+    -0.517451822757721,
+    -0.1891373246908188,
+    0.8157615065574646
+   ],
+   "thetaNorm": 4.434372425079346
+  },
+  {
+   "platform": "python-numpy",
+   "dataset": "synthetic",
+   "n": 1000000,
+   "d": 50,
+   "p": 51,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.010375999977441097,
+     "trainMs": 6076.058493999994,
+     "msPerEpoch": 60.760584939999944,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 6076.068869999972
+    },
+    {
+     "transferInMs": 0.009647999945627816,
+     "trainMs": 5319.880176000083,
+     "msPerEpoch": 53.19880176000083,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 5319.889824000029
+    },
+    {
+     "transferInMs": 0.010071000019706844,
+     "trainMs": 6181.879879000007,
+     "msPerEpoch": 61.81879879000007,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 6181.889950000027
+    },
+    {
+     "transferInMs": 0.009743999953570892,
+     "trainMs": 5301.579446999995,
+     "msPerEpoch": 53.015794469999946,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 5301.589190999948
+    },
+    {
+     "transferInMs": 0.012516999959188979,
+     "trainMs": 5286.1269989999755,
+     "msPerEpoch": 52.861269989999755,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 5286.139515999935
+    }
+   ],
+   "median": {
+    "transferInMs": 0.010071000019706844,
+    "trainMs": 5319.880176000083,
+    "msPerEpoch": 53.19880176000083,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 5319.889824000029
+   },
+   "mse": 0.2493647387720819,
+   "r2": 0.9867815622673635,
+   "thetaHead": [
+    -0.7236560583114624,
+    -0.5810835957527161,
+    -0.517451822757721,
+    -0.1891373246908188,
+    0.8157615065574646
+   ],
+   "thetaNorm": 4.434372425079346
+  },
+  {
+   "platform": "python-tensorflow",
+   "dataset": "synthetic",
+   "n": 1000000,
+   "d": 100,
+   "p": 101,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 222.25876600009542,
+     "trainMs": 4152.356799000017,
+     "msPerEpoch": 41.523567990000174,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 4374.615565000113
+    },
+    {
+     "transferInMs": 459.8514870000372,
+     "trainMs": 3410.7497619999094,
+     "msPerEpoch": 34.107497619999094,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 3870.6012489999466
+    },
+    {
+     "transferInMs": 177.31843199999275,
+     "trainMs": 4289.246783999943,
+     "msPerEpoch": 42.892467839999426,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 4466.565215999935
+    },
+    {
+     "transferInMs": 259.49066700002277,
+     "trainMs": 4806.015559000002,
+     "msPerEpoch": 48.06015559000002,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 5065.506226000025
+    },
+    {
+     "transferInMs": 250.423426999987,
+     "trainMs": 4448.580470000024,
+     "msPerEpoch": 44.485804700000244,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 4699.003897000011
+    }
+   ],
+   "median": {
+    "transferInMs": 250.423426999987,
+    "trainMs": 4289.246783999943,
+    "msPerEpoch": 42.892467839999426,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 4466.565215999935
+   },
+   "mse": 0.24934820887210712,
+   "r2": 0.993441524636712,
+   "thetaHead": [
+    -0.7229920625686646,
+    -0.581565260887146,
+    -0.5179632306098938,
+    -0.19055630266666412,
+    0.8157398104667664
+   ],
+   "thetaNorm": 6.231061935424805
+  },
+  {
+   "platform": "python-torch",
+   "dataset": "synthetic",
+   "n": 1000000,
+   "d": 100,
+   "p": 101,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.04726800000298681,
+     "trainMs": 4074.9307170000293,
+     "msPerEpoch": 40.74930717000029,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 4074.9779850000323
+    },
+    {
+     "transferInMs": 0.050041999998029496,
+     "trainMs": 4260.417026000027,
+     "msPerEpoch": 42.604170260000274,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 4260.467068000025
+    },
+    {
+     "transferInMs": 0.08264099994903518,
+     "trainMs": 4271.227502999977,
+     "msPerEpoch": 42.71227502999977,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 4271.310143999926
+    },
+    {
+     "transferInMs": 0.048149999997804116,
+     "trainMs": 4253.796899999998,
+     "msPerEpoch": 42.537968999999975,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 4253.845049999995
+    },
+    {
+     "transferInMs": 0.05596599999080354,
+     "trainMs": 4491.498729999989,
+     "msPerEpoch": 44.91498729999989,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 4491.55469599998
+    }
+   ],
+   "median": {
+    "transferInMs": 0.050041999998029496,
+    "trainMs": 4260.417026000027,
+    "msPerEpoch": 42.604170260000274,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 4260.467068000025
+   },
+   "mse": 0.2493482080159837,
+   "r2": 0.9934415246592302,
+   "thetaHead": [
+    -0.7229920625686646,
+    -0.581565260887146,
+    -0.5179632306098938,
+    -0.19055630266666412,
+    0.8157398104667664
+   ],
+   "thetaNorm": 6.231061935424805
+  },
+  {
+   "platform": "python-numpy",
+   "dataset": "synthetic",
+   "n": 1000000,
+   "d": 100,
+   "p": 101,
+   "epochs": 100,
+   "alpha": 0.1,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.011847999985548086,
+     "trainMs": 9366.606509999998,
+     "msPerEpoch": 93.66606509999998,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9366.618357999983
+    },
+    {
+     "transferInMs": 0.014093999993747275,
+     "trainMs": 9919.987542999934,
+     "msPerEpoch": 99.19987542999934,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9920.001636999928
+    },
+    {
+     "transferInMs": 0.011708999977599888,
+     "trainMs": 8071.809221999956,
+     "msPerEpoch": 80.71809221999956,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 8071.820930999934
+    },
+    {
+     "transferInMs": 0.01079399999071029,
+     "trainMs": 9441.822350999928,
+     "msPerEpoch": 94.41822350999928,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9441.833144999919
+    },
+    {
+     "transferInMs": 0.012053000091327704,
+     "trainMs": 9899.40047199991,
+     "msPerEpoch": 98.9940047199991,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 9899.412525000002
+    }
+   ],
+   "median": {
+    "transferInMs": 0.011847999985548086,
+    "trainMs": 9441.822350999928,
+    "msPerEpoch": 94.41822350999928,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 9441.833144999919
+   },
+   "mse": 0.24934820975022756,
+   "r2": 0.9934415246136152,
+   "thetaHead": [
+    -0.7229920625686646,
+    -0.581565260887146,
+    -0.5179632306098938,
+    -0.19055630266666412,
+    0.8157398104667664
+   ],
+   "thetaNorm": 6.231061935424805
+  }
+ ]
+}

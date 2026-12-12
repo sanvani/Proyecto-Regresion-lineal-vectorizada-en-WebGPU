@@ -1,0 +1,117 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796691665.354942    1359 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796691665.596981    1359 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI AVX512_BF16 AVX512_FP16 AVX_VNNI AMX_TILE AMX_INT8 AMX_BF16 AMX_FP16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796691667.130195    1359 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+{
+ "python": "3.13.18",
+ "platform": "Linux-6.18.44-fc-v1300-x86_64-with-glibc2.39",
+ "machine": "x86_64",
+ "processor": "x86_64",
+ "cpu_count": 2,
+ "numpy": "2.5.3",
+ "tensorflow": "2.22.0",
+ "tf_devices": [
+  "/physical_device:CPU:0"
+ ],
+ "torch": "2.15.0+cu132",
+ "torch_cuda": false
+}
+[data] n=1000 d=2 generated in 0.0s
+python-tensorflow  synthetic  n=    1000 d=  2  0.247 ms/epoch  mse=0.22571 r2=0.78354
+python-torch       synthetic  n=    1000 d=  2  0.022 ms/epoch  mse=0.22571 r2=0.78354
+python-numpy       synthetic  n=    1000 d=  2  0.003 ms/epoch  mse=0.22571 r2=0.78354
+[data] n=1000 d=5 generated in 0.0s
+python-tensorflow  synthetic  n=    1000 d=  5  0.263 ms/epoch  mse=0.22519 r2=0.89233
+python-torch       synthetic  n=    1000 d=  5  0.021 ms/epoch  mse=0.22519 r2=0.89233
+python-numpy       synthetic  n=    1000 d=  5  0.005 ms/epoch  mse=0.22519 r2=0.89233
+[data] n=1000 d=10 generated in 0.0s
+python-tensorflow  synthetic  n=    1000 d= 10  0.333 ms/epoch  mse=0.22389 r2=0.95027
+python-torch       synthetic  n=    1000 d= 10  0.024 ms/epoch  mse=0.22389 r2=0.95027
+python-numpy       synthetic  n=    1000 d= 10  0.006 ms/epoch  mse=0.22389 r2=0.95027
+[data] n=1000 d=20 generated in 0.0s
+python-tensorflow  synthetic  n=    1000 d= 20  0.250 ms/epoch  mse=0.21818 r2=0.96949
+python-torch       synthetic  n=    1000 d= 20  0.023 ms/epoch  mse=0.21818 r2=0.96949
+python-numpy       synthetic  n=    1000 d= 20  0.006 ms/epoch  mse=0.21818 r2=0.96949
+[data] n=1000 d=50 generated in 0.0s
+python-tensorflow  synthetic  n=    1000 d= 50  0.259 ms/epoch  mse=0.21607 r2=0.98812
+python-torch       synthetic  n=    1000 d= 50  0.025 ms/epoch  mse=0.21607 r2=0.98812
+python-numpy       synthetic  n=    1000 d= 50  0.009 ms/epoch  mse=0.21607 r2=0.98812
+[data] n=1000 d=100 generated in 0.0s
+python-tensorflow  synthetic  n=    1000 d=100  0.257 ms/epoch  mse=0.20571 r2=0.99421
+python-torch       synthetic  n=    1000 d=100  0.030 ms/epoch  mse=0.20571 r2=0.99421
+python-numpy       synthetic  n=    1000 d=100  0.020 ms/epoch  mse=0.20571 r2=0.99421
+[data] n=10000 d=2 generated in 0.0s
+python-tensorflow  synthetic  n=   10000 d=  2  0.351 ms/epoch  mse=0.24390 r2=0.77518
+python-torch       synthetic  n=   10000 d=  2  0.087 ms/epoch  mse=0.24390 r2=0.77518
+python-numpy       synthetic  n=   10000 d=  2  0.015 ms/epoch  mse=0.24390 r2=0.77518
+[data] n=10000 d=5 generated in 0.0s
+python-tensorflow  synthetic  n=   10000 d=  5  0.302 ms/epoch  mse=0.24374 r2=0.88213
+python-torch       synthetic  n=   10000 d=  5  0.086 ms/epoch  mse=0.24374 r2=0.88213
+python-numpy       synthetic  n=   10000 d=  5  0.035 ms/epoch  mse=0.24374 r2=0.88213
+[data] n=10000 d=10 generated in 0.0s
+python-tensorflow  synthetic  n=   10000 d= 10  0.306 ms/epoch  mse=0.24352 r2=0.95028
+python-torch       synthetic  n=   10000 d= 10  0.099 ms/epoch  mse=0.24352 r2=0.95028
+python-numpy       synthetic  n=   10000 d= 10  0.039 ms/epoch  mse=0.24352 r2=0.95028
+[data] n=10000 d=20 generated in 0.0s
+python-tensorflow  synthetic  n=   10000 d= 20  0.353 ms/epoch  mse=0.24341 r2=0.96909
+python-torch       synthetic  n=   10000 d= 20  0.090 ms/epoch  mse=0.24341 r2=0.96909
+python-numpy       synthetic  n=   10000 d= 20  0.040 ms/epoch  mse=0.24341 r2=0.96909
+[data] n=10000 d=50 generated in 0.0s
+python-tensorflow  synthetic  n=   10000 d= 50  0.426 ms/epoch  mse=0.24271 r2=0.98745
+python-torch       synthetic  n=   10000 d= 50  0.100 ms/epoch  mse=0.24271 r2=0.98745
+python-numpy       synthetic  n=   10000 d= 50  0.093 ms/epoch  mse=0.24271 r2=0.98745
+[data] n=10000 d=100 generated in 0.0s
+python-tensorflow  synthetic  n=   10000 d=100  0.598 ms/epoch  mse=0.24186 r2=0.99375
+python-torch       synthetic  n=   10000 d=100  0.159 ms/epoch  mse=0.24186 r2=0.99375
+python-numpy       synthetic  n=   10000 d=100  0.288 ms/epoch  mse=0.24186 r2=0.99375
+[data] n=100000 d=2 generated in 0.0s
+python-tensorflow  synthetic  n=  100000 d=  2  0.903 ms/epoch  mse=0.24717 r2=0.77782
+python-torch       synthetic  n=  100000 d=  2  0.775 ms/epoch  mse=0.24717 r2=0.77782
+python-numpy       synthetic  n=  100000 d=  2  0.168 ms/epoch  mse=0.24717 r2=0.77782
+[data] n=100000 d=5 generated in 0.0s
+python-tensorflow  synthetic  n=  100000 d=  5  0.802 ms/epoch  mse=0.24716 r2=0.88183
+python-torch       synthetic  n=  100000 d=  5  1.045 ms/epoch  mse=0.24716 r2=0.88183
+python-numpy       synthetic  n=  100000 d=  5  0.438 ms/epoch  mse=0.24716 r2=0.88183
+[data] n=100000 d=10 generated in 0.0s
+python-tensorflow  synthetic  n=  100000 d= 10  0.991 ms/epoch  mse=0.24713 r2=0.94907
+python-torch       synthetic  n=  100000 d= 10  1.239 ms/epoch  mse=0.24713 r2=0.94907
+python-numpy       synthetic  n=  100000 d= 10  0.849 ms/epoch  mse=0.24713 r2=0.94907
+[data] n=100000 d=20 generated in 0.1s
+python-tensorflow  synthetic  n=  100000 d= 20  1.260 ms/epoch  mse=0.24714 r2=0.96760
+python-torch       synthetic  n=  100000 d= 20  1.517 ms/epoch  mse=0.24714 r2=0.96760
+python-numpy       synthetic  n=  100000 d= 20  1.016 ms/epoch  mse=0.24714 r2=0.96760
+[data] n=100000 d=50 generated in 0.3s
+python-tensorflow  synthetic  n=  100000 d= 50  1.454 ms/epoch  mse=0.24708 r2=0.98701
+python-torch       synthetic  n=  100000 d= 50  1.357 ms/epoch  mse=0.24708 r2=0.98701
+python-numpy       synthetic  n=  100000 d= 50  2.178 ms/epoch  mse=0.24708 r2=0.98701
+[data] n=100000 d=100 generated in 0.6s
+python-tensorflow  synthetic  n=  100000 d=100  2.942 ms/epoch  mse=0.24689 r2=0.99355
+python-torch       synthetic  n=  100000 d=100  2.867 ms/epoch  mse=0.24689 r2=0.99355
+python-numpy       synthetic  n=  100000 d=100  3.433 ms/epoch  mse=0.24689 r2=0.99355
+[data] n=1000000 d=2 generated in 0.1s
+python-tensorflow  synthetic  n= 1000000 d=  2  3.423 ms/epoch  mse=0.24937 r2=0.77538
+python-torch       synthetic  n= 1000000 d=  2  9.787 ms/epoch  mse=0.24937 r2=0.77538
+python-numpy       synthetic  n= 1000000 d=  2  2.402 ms/epoch  mse=0.24937 r2=0.77538
+[data] n=1000000 d=5 generated in 0.2s
+python-tensorflow  synthetic  n= 1000000 d=  5  3.571 ms/epoch  mse=0.24937 r2=0.88012
+python-torch       synthetic  n= 1000000 d=  5  10.229 ms/epoch  mse=0.24937 r2=0.88012
+python-numpy       synthetic  n= 1000000 d=  5  5.647 ms/epoch  mse=0.24937 r2=0.88012
+[data] n=1000000 d=10 generated in 0.5s
+python-tensorflow  synthetic  n= 1000000 d= 10  6.105 ms/epoch  mse=0.24937 r2=0.94904
+python-torch       synthetic  n= 1000000 d= 10  10.610 ms/epoch  mse=0.24937 r2=0.94904
+python-numpy       synthetic  n= 1000000 d= 10  8.742 ms/epoch  mse=0.24937 r2=0.94904
+[data] n=1000000 d=20 generated in 0.8s
+python-tensorflow  synthetic  n= 1000000 d= 20  10.255 ms/epoch  mse=0.24937 r2=0.96724
+python-torch       synthetic  n= 1000000 d= 20  14.832 ms/epoch  mse=0.24937 r2=0.96724
+python-numpy       synthetic  n= 1000000 d= 20  21.869 ms/epoch  mse=0.24937 r2=0.96724
+[data] n=1000000 d=50 generated in 2.9s
+python-tensorflow  synthetic  n= 1000000 d= 50  25.297 ms/epoch  mse=0.24936 r2=0.98678
+python-torch       synthetic  n= 1000000 d= 50  26.281 ms/epoch  mse=0.24936 r2=0.98678
+python-numpy       synthetic  n= 1000000 d= 50  53.199 ms/epoch  mse=0.24936 r2=0.98678
+[data] n=1000000 d=100 generated in 5.4s
+python-tensorflow  synthetic  n= 1000000 d=100  42.892 ms/epoch  mse=0.24935 r2=0.99344
+python-torch       synthetic  n= 1000000 d=100  42.604 ms/epoch  mse=0.24935 r2=0.99344
+python-numpy       synthetic  n= 1000000 d=100  94.418 ms/epoch  mse=0.24935 r2=0.99344
+saved results/python_cloud.json

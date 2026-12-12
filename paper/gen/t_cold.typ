@@ -1,0 +1,11 @@
+#text(size: 7.5pt)[#table(columns: 4, align: (left, right, right, right),
+  stroke: none, inset: (x: 3pt, y: 2.2pt),
+  table.hline(stroke: 0.7pt),
+  [*Plataforma*], [*Arranque único*], [*Calent. $10^3 times 10$*], [*Calent. $10^6 times 50$*],
+  table.hline(stroke: 0.4pt),
+  [WebGPU], [9.55], [15.0], [302],
+  [ingenuo], [9.70], [18.0], [—],
+  [TF.js-WG], [—], [12.3], [264],
+  [TF.js-GL], [—], [470], [4260],
+  table.hline(stroke: 0.7pt),
+)]

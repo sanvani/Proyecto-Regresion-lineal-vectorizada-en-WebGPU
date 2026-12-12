@@ -1,0 +1,12 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>WebGPU linear regression benchmark</title>
+<body>
+<h3>WebGPU linear regression — benchmark page</h3>
+<p>Use <code>LinRegBench.runCase({...})</code> from the console (see README) or run <code>npm run bench</code>.</p>
+<pre id="log"></pre>
+<!-- TensorFlow.js baselines (pinned versions) -->
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-backend-webgpu@4.22.0/dist/tf-backend-webgpu.min.js"></script>
+<script src="../../dist/bench.iife.js"></script>
+</body>

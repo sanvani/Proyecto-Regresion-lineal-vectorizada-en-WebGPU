@@ -1,0 +1,11 @@
+#text(size: 7.5pt)[#table(columns: 4, align: (center, right, right, right),
+  stroke: none, inset: (x: 3pt, y: 2.2pt),
+  table.hline(stroke: 0.7pt),
+  [*N*], [*Mediana $T_2/T_1$*], [*Mín.*], [*Máx.*],
+  table.hline(stroke: 0.4pt),
+  [$10^3$], [1.238], [1.035], [1.409],
+  [$10^4$], [1.149], [1.111], [1.207],
+  [$10^5$], [0.997], [0.834], [1.050],
+  [$10^6$], [1.015], [0.999], [1.024],
+  table.hline(stroke: 0.7pt),
+)]

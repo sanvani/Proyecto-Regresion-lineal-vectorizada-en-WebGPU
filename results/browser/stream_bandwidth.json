@@ -1,0 +1,1 @@
+[{"mib":16,"iters":128,"msPerPass":0.364,"GBps":46.1,"minMs":0.291,"maxMs":0.509},{"mib":64,"iters":32,"msPerPass":1.025,"GBps":65.5,"minMs":0.994,"maxMs":1.522},{"mib":128,"iters":16,"msPerPass":1.925,"GBps":69.7,"minMs":1.906,"maxMs":2.15},{"mib":256,"iters":8,"msPerPass":3.875,"GBps":69.3,"minMs":3.787,"maxMs":4.162}]

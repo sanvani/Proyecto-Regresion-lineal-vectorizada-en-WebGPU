@@ -1,0 +1,348 @@
+{
+ "environment": {
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v1300-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "processor": "x86_64",
+  "cpu_count": 2,
+  "numpy": "2.5.3",
+  "tensorflow": "2.22.0",
+  "tf_devices": [
+   "/physical_device:CPU:0"
+  ],
+  "torch": "2.15.0+cu132",
+  "torch_cuda": false
+ },
+ "results": [
+  {
+   "platform": "python-tensorflow",
+   "dataset": "california",
+   "n": 20640,
+   "d": 8,
+   "p": 9,
+   "epochs": 100,
+   "alpha": 0.2563837988500708,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.9110229999578223,
+     "trainMs": 37.325775999988764,
+     "msPerEpoch": 0.37325775999988764,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 38.236798999946586
+    },
+    {
+     "transferInMs": 0.8943039999849134,
+     "trainMs": 37.09137100008775,
+     "msPerEpoch": 0.3709137100008775,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 37.98567500007266
+    },
+    {
+     "transferInMs": 0.8718740000404068,
+     "trainMs": 36.64705300002424,
+     "msPerEpoch": 0.36647053000024243,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 37.51892700006465
+    },
+    {
+     "transferInMs": 1.014434000012443,
+     "trainMs": 37.318047999974624,
+     "msPerEpoch": 0.37318047999974624,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 38.33248199998707
+    },
+    {
+     "transferInMs": 1.069780999955583,
+     "trainMs": 43.9295180000272,
+     "msPerEpoch": 0.439295180000272,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 44.999298999982784
+    },
+    {
+     "transferInMs": 1.311006000037196,
+     "trainMs": 40.73688600010428,
+     "msPerEpoch": 0.4073688600010428,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 42.04789200014147
+    },
+    {
+     "transferInMs": 0.869822000026943,
+     "trainMs": 38.14784700000473,
+     "msPerEpoch": 0.3814784700000473,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 39.017669000031674
+    },
+    {
+     "transferInMs": 0.9028570000282343,
+     "trainMs": 38.87612599999102,
+     "msPerEpoch": 0.3887612599999102,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 39.77898300001925
+    },
+    {
+     "transferInMs": 0.8903279999685765,
+     "trainMs": 40.19079099998635,
+     "msPerEpoch": 0.4019079099998635,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 41.081118999954924
+    },
+    {
+     "transferInMs": 0.9010950000174489,
+     "trainMs": 39.1565449999689,
+     "msPerEpoch": 0.391565449999689,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 40.05763999998635
+    }
+   ],
+   "median": {
+    "transferInMs": 0.9019760000228416,
+    "trainMs": 38.511986499997874,
+    "msPerEpoch": 0.38511986499997874,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 39.39832600002546
+   },
+   "mse": 0.4882030548649857,
+   "r2": 0.6333574078718367,
+   "thetaHead": [
+    -0.7015462517738342,
+    -0.7546266317367554,
+    0.16339734196662903,
+    -0.14474375545978546,
+    0.2990175485610962
+   ],
+   "thetaNorm": 2.523966073989868
+  },
+  {
+   "platform": "python-torch",
+   "dataset": "california",
+   "n": 20640,
+   "d": 8,
+   "p": 9,
+   "epochs": 100,
+   "alpha": 0.2563837988500708,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.023527000053036318,
+     "trainMs": 13.889231000007385,
+     "msPerEpoch": 0.13889231000007385,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 13.912758000060421
+    },
+    {
+     "transferInMs": 0.01569500000186963,
+     "trainMs": 13.617406999969717,
+     "msPerEpoch": 0.13617406999969717,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 13.633101999971586
+    },
+    {
+     "transferInMs": 0.02170300001580472,
+     "trainMs": 13.89228000005005,
+     "msPerEpoch": 0.1389228000005005,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 13.913983000065855
+    },
+    {
+     "transferInMs": 0.015142999927775236,
+     "trainMs": 14.279308000027413,
+     "msPerEpoch": 0.14279308000027413,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 14.294450999955188
+    },
+    {
+     "transferInMs": 0.011359000041011313,
+     "trainMs": 15.06043300003057,
+     "msPerEpoch": 0.1506043300003057,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 15.071792000071582
+    },
+    {
+     "transferInMs": 0.014413999906537356,
+     "trainMs": 14.076088000024356,
+     "msPerEpoch": 0.14076088000024356,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 14.090501999930893
+    },
+    {
+     "transferInMs": 0.014724999914506043,
+     "trainMs": 13.694830000076763,
+     "msPerEpoch": 0.13694830000076763,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 13.70955499999127
+    },
+    {
+     "transferInMs": 0.01584200003890146,
+     "trainMs": 13.931189000004451,
+     "msPerEpoch": 0.1393118900000445,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 13.947031000043353
+    },
+    {
+     "transferInMs": 0.0108759999193353,
+     "trainMs": 13.37257000000136,
+     "msPerEpoch": 0.1337257000000136,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 13.383445999920696
+    },
+    {
+     "transferInMs": 0.009877000024971494,
+     "trainMs": 13.188720000016474,
+     "msPerEpoch": 0.13188720000016474,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 13.198597000041445
+    }
+   ],
+   "median": {
+    "transferInMs": 0.01493399992114064,
+    "trainMs": 13.890755500028718,
+    "msPerEpoch": 0.13890755500028718,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 13.913370500063138
+   },
+   "mse": 0.4882030598121198,
+   "r2": 0.6333574041565178,
+   "thetaHead": [
+    -0.7015461325645447,
+    -0.754626452922821,
+    0.16339731216430664,
+    -0.14474381506443024,
+    0.29901745915412903
+   ],
+   "thetaNorm": 2.523966073989868
+  },
+  {
+   "platform": "python-numpy",
+   "dataset": "california",
+   "n": 20640,
+   "d": 8,
+   "p": 9,
+   "epochs": 100,
+   "alpha": 0.2563837988500708,
+   "status": "ok",
+   "reps": [
+    {
+     "transferInMs": 0.0025049999976545223,
+     "trainMs": 7.151712999984738,
+     "msPerEpoch": 0.07151712999984738,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 7.154217999982393
+    },
+    {
+     "transferInMs": 0.0022629999421042157,
+     "trainMs": 6.984490000036203,
+     "msPerEpoch": 0.06984490000036203,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 6.986752999978307
+    },
+    {
+     "transferInMs": 0.0024759999632806284,
+     "trainMs": 6.7400770000176635,
+     "msPerEpoch": 0.06740077000017664,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 6.742552999980944
+    },
+    {
+     "transferInMs": 0.0014490000239675283,
+     "trainMs": 6.762639000044146,
+     "msPerEpoch": 0.06762639000044146,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 6.764088000068114
+    },
+    {
+     "transferInMs": 0.0009579999868947198,
+     "trainMs": 6.738669000014852,
+     "msPerEpoch": 0.06738669000014852,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 6.739627000001747
+    },
+    {
+     "transferInMs": 0.0009849999287325772,
+     "trainMs": 6.733685000085643,
+     "msPerEpoch": 0.06733685000085643,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 6.7346700000143755
+    },
+    {
+     "transferInMs": 0.0012159999869254534,
+     "trainMs": 6.682626999918284,
+     "msPerEpoch": 0.06682626999918284,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 6.68384299990521
+    },
+    {
+     "transferInMs": 0.0010269999393131002,
+     "trainMs": 6.690388000038183,
+     "msPerEpoch": 0.06690388000038183,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 6.691414999977496
+    },
+    {
+     "transferInMs": 0.001042999997480365,
+     "trainMs": 6.687848000069607,
+     "msPerEpoch": 0.06687848000069607,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 6.688891000067088
+    },
+    {
+     "transferInMs": 0.0011140000424347818,
+     "trainMs": 6.679594999923211,
+     "msPerEpoch": 0.06679594999923211,
+     "gpuMs": null,
+     "transferOutMs": 0.0,
+     "totalMs": 6.6807089999656455
+    }
+   ],
+   "median": {
+    "transferInMs": 0.0011650000146801176,
+    "trainMs": 6.736177000050247,
+    "msPerEpoch": 0.06736177000050247,
+    "gpuMs": null,
+    "transferOutMs": 0.0,
+    "totalMs": 6.737148500008061
+   },
+   "mse": 0.488203062549369,
+   "r2": 0.6333574021008318,
+   "thetaHead": [
+    -0.7015460729598999,
+    -0.7546263933181763,
+    0.16339731216430664,
+    -0.14474381506443024,
+    0.2990177273750305
+   ],
+   "thetaNorm": 2.523966073989868
+  }
+ ]
+}

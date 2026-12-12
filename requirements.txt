@@ -1,0 +1,10 @@
+# Dependencias de Python (baselines, análisis y compilación del artículo).
+# Versiones con las que se obtuvieron los resultados reportados.
+numpy==2.5.3
+pandas==3.0.5
+matplotlib==3.11.2
+scipy==1.18.1
+scikit-learn==1.9.1
+tensorflow-cpu==2.22.0
+torch==2.15.0
+typst==0.15.2
